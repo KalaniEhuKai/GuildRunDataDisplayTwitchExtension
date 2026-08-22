@@ -31,18 +31,15 @@ flowchart TD
 > [!IMPORTANT]
 > **Official Database Update Protocol**:
 > 1. **No Stale Cached Data Policy**:
->    **NEVER** use old cached JSON parameter files (`exact_base_relic_parameters.json`, `relic_asset_parameters.json`) or stale `.assets` float caches. Every database generation run **MUST** execute a fresh extraction directly from the local game binary files (`GameAssembly.dll` + `global-metadata.dat` + Addressables bundles).
-> 2. **Primary Generation (Fresh Game Binaries)**:
+>    **NEVER** use old cached JSON parameter files (`exact_base_relic_parameters.json`, `relic_asset_parameters.json`) or stale `.assets` float caches. Every database generation run **MUST** execute a fresh extraction directly from local game binary files (`GameAssembly.dll` + `global-metadata.dat` + Addressables bundles).
+> 2. **Dynamic Ascension-Scaling Relics**:
+>    For certain internal/starter relics (e.g. `Relic_720` *Starter Kit: Instant Shards*), **there is NO static constant parameter value** in game files. In the game engine, parameters for these relics are calculated dynamically at runtime based on the player's active Ascension Rank / Run Difficulty. These placeholders (`{0}`, `{1}`) are preserved clean in the database so the Twitch Extension can dynamically compute or bind live RAM values during a broadcast.
+> 3. **Primary Generation (Fresh Game Binaries)**:
 >    Generate the initial database using the **100% fresh offline extraction pipeline** from local game files (`localization-string-tables-english.bundle`, `sharedassets1.assets`, and `GameAssembly.dll`).
-> 3. **Verification Acquisition (Public Wiki Scrape)**:
+> 4. **Verification Acquisition (Public Wiki Scrape)**:
 >    Scrape active public data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/).
-> 4. **Automated Diffing & User Review**:
+> 5. **Automated Diffing & User Review**:
 >    Compare the fresh offline game-file database against the Wiki scrape, and **present all diffs to the user for review and final decision**.
-> 5. **Benefits**:
->    - Guarantees fresh, non-stale data on every execution.
->    - Uses the Wiki to validate and double-check offline data extraction logic.
->    - Protects against cases where the Wiki is outdated, wrong, or missing internal relics.
->    - Ensures the user maintains full architectural authority over all patch balance decisions.
 
 ---
 
@@ -71,7 +68,7 @@ flowchart TD
 
 ---
 
-### Phase 4: Group Classification & Non-1:1 Parameter Indexing Engine
+### Phase 4: Group Classification & Dynamic Parameter Binding Engine
 
 All 408 relics in game files are classified into **3 distinct categories**:
 
@@ -79,11 +76,11 @@ All 408 relics in game files are classified into **3 distinct categories**:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group 1** | **Pure Static Text** | Relics with zero `{0}` placeholders and no quest variables. | **36 relics** | String Tables | **N/A** (0 placeholders) |
 | **Group 2** | **Pure Asset Constants** | Relics with static parameters defined in `.assets` files without custom C# logic. | **74 relics** | `GameAssembly.dll` / `PassiveAbilityHolder` | **100% 1:1 Match**: Floats map directly to `{0}`, `{1}`. |
-| **Group 3** | **Code-Defined / Dynamic / Quests** | Relics with custom C# logic in `RelicEffectsProvider.cs`. | **298 relics** | `GameAssembly.dll` (`RelicEffectsProvider.cs`) | **Non-1:1 Mapping**: Execute C# `FormatDescription()` index mapping on `Action` constructor parameters. |
+| **Group 3** | **Code-Defined / Dynamic / Quests** | Relics with custom C# logic in `RelicEffectsProvider.cs`. | **298 relics** | `GameAssembly.dll` (`RelicEffectsProvider.cs`) | **Non-1:1 Mapping & Ascension Scaling**: Execute C# `FormatDescription()` index mapping on `Action` constructor parameters. Dynamic Ascension-scaling relics retain clean `{0}`, `{1}` placeholders. |
 
 ---
 
-### **Handling Non-1:1 Parameter Indexing & Sentinels in Group 3**
+### **Handling Non-1:1 Parameter Indexing, Sentinels, & Ascension Scaling**
 
 > [!IMPORTANT]
 > **Rules for Action Constructor Parameter Mapping**:
@@ -91,8 +88,8 @@ All 408 relics in game files are classified into **3 distinct categories**:
 >    For trigger relics (e.g. `Relic_711` *Acceleration Fluctuator*), the `Action` constructor receives `[10.0, 10.0, 10.0]`. The leading element `[0]` (`10.0`) is an internal C# event flag (`TriggerType.Rush`) and **must be skipped**, while elements `[1]` and `[2]` map to `{0}` (Attack Speed) and `{1}` (Attack).
 > 2. **Quest Requirement & Reward Reuse**:
 >    For Quest relics (e.g. `Relic_1018` *Poison Vessel*), `{0}` is reused for both Quest Target and Reward. Element `[0]` (`100`) populates all `{0}` instances, while element `[1]` (`20`) populates `{1}`.
-> 3. **Multi-Paragraph Relics (e.g. `Relic_900` Red Rift)**:
->    `RedRiftAct2BossFrostResistAction(5f, 2f, 50f)` maps `constructorParams[0]` $\rightarrow \{0\}$, `[1]` $\rightarrow \{1\}$ (Act 2), and `[2]` $\rightarrow \{2\}$ (50% Frost Resistance).
+> 3. **Dynamic Ascension-Scaling Relics**:
+>    Starter kits (e.g. `Relic_720` *Starter Kit: Instant Shards*) do not store static float constants in C#. The C# runtime calculates `{0}` dynamically based on active Ascension Rank (`Ascension 1 = 50`, `Ascension 5 = 35`, `Ascension 10 = 20`). These placeholders remain `{0}` in `guildrundatabase.js` for dynamic Twitch Extension runtime computation.
 
 ---
 
@@ -100,8 +97,8 @@ All 408 relics in game files are classified into **3 distinct categories**:
 
 1. **Step 2: Wiki Scrape**: Scrape active public relic data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/).
 2. **Step 3: Automated Diffing Engine**: Run `compare_offline_game_db_vs_wiki_scrape.py` to generate diffs.
-3. **Step 4: User Review & Approval**: Present all diffs directly to the user for final decision.
-4. **Step 5: Deployment & Packaging**: Write approved data to `guildrundatabase.js` and `guildrundatabase.new.js`, then run `node tools/build-zip.js` to package `extension.zip`.
+3. **Step 4: User Review & Approval (Node K)**: Present all diffs directly to the user for explicit approval.
+4. **Step 5: Deployment & Packaging (Node L)**: Write approved data to `guildrundatabase.js` and `guildrundatabase.new.js`, then run `node tools/build-zip.js` to package `extension.zip`.
 
 ---
 
