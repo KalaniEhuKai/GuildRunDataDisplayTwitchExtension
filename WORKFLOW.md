@@ -1,6 +1,6 @@
 # Guild Run Relic Database Generation Workflow
 
-This document outlines the official technical pipeline used to extract, classify, resolve, and verify the `guildrundatabase.json` / `guildrundatabase.js` for the **Guild Run Twitch Extension** and **Game Data Bridge**.
+This document outlines the official technical pipeline used to extract, classify, resolve, verify, and generate the `guildrundatabase.json` / `guildrundatabase.js` for the **Guild Run Twitch Extension** and **Game Data Bridge**.
 
 ---
 
@@ -11,16 +11,17 @@ flowchart TD
     A["Local Game Files (Offline)"] --> B["Step 1: Offline Game-Data Database Generation"]
     B --> C["1a. Extract String Templates (localization-string-tables-english.bundle)"]
     B --> D["1b. Extract Metadata & Group 2 Floats (RelicSheetHolder & PassiveAbilityHolder)"]
-    B --> E["1c. Decompile C# Base Parameters & Format Rules (GameAssembly.dll + global-metadata.dat)"]
-    C & D & E --> F["Generated Offline Game Database"]
+    B --> E["1c. Decompile C# Relic Registrations & Action Constructors (GameAssembly.dll + global-metadata.dat)"]
+    B --> F["1d. Execute C# Action Parameter Mapping Engine (Handling Non-1:1 Indexing & Sentinels)"]
+    C & D & E & F --> G["Generated Offline Game Database"]
 
-    G["Public Wiki (https://guildrun.wiki/relics/)"] --> H["Step 2: Scrape Live Public Wiki Data"]
+    H["Public Wiki (https://guildrun.wiki/relics/)"] --> I["Step 2: Scrape Live Public Wiki Data"]
     
-    F --> I["Step 3: Automated Offline DB vs Wiki Diffing Engine"]
-    H --> I
+    G --> J["Step 3: Automated Offline DB vs Wiki Diffing Engine"]
+    I --> J
     
-    I --> J["Step 4: Present Diffs to User for Review & Final Approval"]
-    J --> K["Step 5: Write Approved Database (guildrundatabase.js) & Package extension.zip"]
+    J --> K["Step 4: Present Diffs to User for Review & Approval"]
+    K --> L["Step 5: Write Approved Database (guildrundatabase.js) & Package extension.zip"]
 ```
 
 ---
@@ -32,8 +33,8 @@ flowchart TD
 > 1. **Primary Generation (Offline Game Binaries)**:
 >    Generate the initial database using the **100% offline extraction pipeline** from local game files (`localization-string-tables-english.bundle`, `sharedassets1.assets`, and `GameAssembly.dll`).
 > 2. **Verification Acquisition (Public Wiki Scrape)**:
->    Scrape the active public data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/).
-> 3. **Diffing & Review**:
+>    Scrape active public data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/).
+> 3. **Automated Diffing & Review**:
 >    Compare the offline game-file database against the Wiki scrape, and **present all diffs to the user for review and final decision**.
 > 4. **Benefits**:
 >    - Uses the Wiki to validate and double-check offline data extraction logic.
@@ -42,7 +43,7 @@ flowchart TD
 
 ---
 
-## Detailed Technical Pipeline Phases
+## Detailed Offline Technical Pipeline (Step 1)
 
 ### Phase 1: Raw String Template Extraction
 * **Source Asset**: `Guildrun_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle`
@@ -62,13 +63,12 @@ flowchart TD
 * **Source Files**: `GameAssembly.dll` and `Guildrun_Data/il2cpp_data/Metadata/global-metadata.dat`
 * **Tooling**: `Il2CppInspector` / `Cpp2IL` C# IL2CPP decompiler.
 * **Action**:
-  - Decompile `RelicEffectsProvider` C# partial classes (`RelicEffectsProvider.Common.cs`, `Rare.cs`, `Epic.cs`, `Legendary.cs`, `Unique.cs`, `ActBoss.cs`).
-  - Extract static parameter float arrays from `GetBaseParameters()` for each relic class.
-  - Extract C# parameter binding and formatting rules from `FormatDescription()` methods.
+  - Decompile `RelicEffectsProvider` C# registration methods (`PopulateCommon()`, `PopulateRare()`, `PopulateEpic()`, `PopulateLegendary()`, `PopulateUnique()`, `PopulateActBoss()`, `PopulateTeamSize()`).
+  - Extract the exact C# `Action` class instances and constructor float parameters for each relic (e.g. `GrantShardsAction(45f)` for `Relic_6010`, `StatBuffAction(50f, 4f)` for `Relic_2014`, `RedRiftAct2BossFrostResistAction(5f, 2f, 50f)` for `Relic_900`).
 
 ---
 
-### Phase 4: Group Classification & Parameter Indexing Engine
+### Phase 4: Group Classification & Non-1:1 Parameter Indexing Engine
 
 All 408 relics in game files are classified into **3 distinct categories**:
 
@@ -76,14 +76,29 @@ All 408 relics in game files are classified into **3 distinct categories**:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group 1** | **Pure Static Text** | Relics with zero `{0}` placeholders and no quest variables. | **36 relics** | String Tables | **N/A** (0 placeholders) |
 | **Group 2** | **Pure Asset Constants** | Relics with static parameters defined in `.assets` files without custom C# logic. | **74 relics** | `PassiveAbilityHolder` (`sharedassets1.assets`) | **100% 1:1 Match**: `GetFloatParameters()` floats map directly to `{0}`, `{1}`. |
-| **Group 3** | **Code-Defined / Dynamic / Quests** | Relics with custom C# logic in `RelicEffectsProvider.cs`. | **298 relics** | `GameAssembly.dll` (`RelicEffectsProvider.cs`) | **Non-1:1 Mapping**: Execute C# `FormatDescription()` index mapping on `GetBaseParameters()` (skipping leading trigger flags like `TriggerType.Rush = 10`). |
+| **Group 3** | **Code-Defined / Dynamic / Quests** | Relics with custom C# logic in `RelicEffectsProvider.cs`. | **298 relics** | `GameAssembly.dll` (`RelicEffectsProvider.cs`) | **Non-1:1 Mapping**: Execute C# `FormatDescription()` index mapping on `Action` constructor parameters. |
 
 ---
 
-### Phase 5: Diffing, User Review, & Final Packaging
-1. **Automated Diffing Script**: `compare_offline_game_db_vs_wiki_scrape.py`.
-2. **User Review**: Present all diffs (text changes, number differences, missing items) directly to the user for approval.
-3. **Final Deployment**: Write approved data to `guildrundatabase.js` and `guildrundatabase.new.js`, then run `node tools/build-zip.js` to package `extension.zip`.
+### **Handling Non-1:1 Parameter Indexing & Sentinels in Group 3**
+
+> [!IMPORTANT]
+> **Rules for Action Constructor Parameter Mapping**:
+> 1. **Leading C# Event Listener / Trigger Flags**:
+>    For trigger relics (e.g. `Relic_711` *Acceleration Fluctuator*), the `Action` constructor receives `[10.0, 10.0, 10.0]`. The leading element `[0]` (`10.0`) is an internal C# event flag (`TriggerType.Rush`) and **must be skipped**, while elements `[1]` and `[2]` map to `{0}` (Attack Speed) and `{1}` (Attack).
+> 2. **Quest Requirement & Reward Reuse**:
+>    For Quest relics (e.g. `Relic_1018` *Poison Vessel*), `{0}` is reused for both Quest Target and Reward. Element `[0]` (`100`) populates all `{0}` instances, while element `[1]` (`20`) populates `{1}`.
+> 3. **Multi-Paragraph Relics (e.g. `Relic_900` Red Rift)**:
+>    `RedRiftAct2BossFrostResistAction(5f, 2f, 50f)` maps `constructorParams[0]` $\rightarrow \{0\}$, `[1]` $\rightarrow \{1\}$ (Act 2), and `[2]` $\rightarrow \{2\}$ (50% Frost Resistance).
+
+---
+
+## Verification & Deployment (Steps 2–5)
+
+1. **Step 2: Wiki Scrape**: Scrape active public relic data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/).
+2. **Step 3: Automated Diffing Engine**: Run `compare_offline_game_db_vs_wiki_scrape.py` to generate diffs.
+3. **Step 4: User Review & Approval**: Present all diffs directly to the user for final decision.
+4. **Step 5: Deployment & Packaging**: Write approved data to `guildrundatabase.js` and `guildrundatabase.new.js`, then run `node tools/build-zip.js` to package `extension.zip`.
 
 ---
 
