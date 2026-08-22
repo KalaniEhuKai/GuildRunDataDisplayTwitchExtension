@@ -8,79 +8,73 @@ This document outlines the technical pipeline used to extract, classify, align, 
 
 ```mermaid
 flowchart TD
-    A["Phase 1: Wiki Baseline & Description Acquisition<br/>(https://guildrun.wiki/relics/)"] --> D["Phase 4: Parameter Alignment & Wiki Ground-Truth Policy"]
-    B["Phase 2: Unity Addressables Asset Extraction<br/>(localization-string-tables-english.bundle)"] --> C["Phase 3: Group Classification<br/>(Group 1, Group 2, Group 3)"]
-    C --> D
-    D --> E["Phase 5: Automated Verification & Packaging"]
-    E --> F["Generated Database<br/>(guildrundatabase.js / guildrundatabase.new.js)"]
+    A["Game Installation Files & Public Wiki"] --> B["Phase 1: String Template Extraction<br/>(localization-string-tables-english.bundle)"]
+    A --> C["Phase 2: Relic Sheet & Asset Parameter Extraction<br/>(RelicSheetHolder & PassiveAbilityHolder in sharedassets1.assets)"]
+    A --> D["Phase 3: C# Executable Binary Decompilation<br/>(GameAssembly.dll + global-metadata.dat)"]
+    B --> E["Phase 4: Golden Rule Resolution Engine"]
+    C --> E
+    D --> E
+    E --> F["Phase 5: Automated Packaging & Verification"]
+    F --> G["Generated Database<br/>(guildrundatabase.js / extension.zip)"]
 ```
 
 ---
 
 ## Detailed Pipeline Phases
 
-### Phase 1: Wiki Baseline & Description Acquisition
-1. **Primary Source Data**: Relic data scraped from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/) stored in `guildrundatabase.js`.
+### Phase 1: Raw String Template Extraction
+1. **Source Asset**: `Guildrun_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle`
 2. **Contents**:
-   - 316 active public game relics.
-   - Latest-patch human-readable descriptions, shop costs, and rarities.
-   - Internal numeric Relic IDs (e.g. `Relic_1000`, `Relic_713`, `Relic_6010`) extracted from icon URLs (`/assets/icons/relic/<ID>.webp`).
-   - Cloudflare R2 icon image URLs and rarity classifications (`common`, `uncommon`, `rare`, `unique`, `legendary`).
+   - Extracted `Name`, `Description`, `QuestRequirements`, and `QuestRewards` localization string entries for all 408 relics.
+   - Cleaned Unity rich-text tags (`<bold>`, `<poison>`, `<shield>`, `<rush>`, `<stall>`).
+   - Retained exact template placeholders (`{0}`, `{1}`, `{2}`) in `raw_template` for all parameter-dependent relics.
 
 ---
 
-### Phase 2: Unity Addressables Game Asset Extraction
-1. **Source Assets**:
-   - `Guildrun_Data/StreamingAssets/aa/StandaloneWindows64/localization-string-tables-english(en)_assets_all.bundle`
-   - `Guildrun_Data/StreamingAssets/aa/StandaloneWindows64/localization-assets-shared_assets_all.bundle`
-   - `Guildrun_Data/sharedassets1.assets` (MonoBehaviours: `RelicSheetHolder` Path ID 60847, `PassiveAbilityHolder` Path ID 60843)
-2. **Extraction Steps**:
-   - Extract official in-game `Name` and `Description` localization string entries for all 408 relics (316 public wiki relics + 92 internal/event relics).
-   - For Quest Relics, inspect specialized localization keys:
-     - `QuestDescription` / `QuestRequirements`
-     - `QuestRewardDescription` / `QuestRewards`
-     - Combine into unified format: `"Quest: <Requirement>. Rewards: <Reward>."`
-   - Clean Unity rich-text markup tags (`<bold>`, `<poison>`, `<shield>`, `<rush>`, `<stall>`).
-   - Retain exact template placeholders (`{0}`, `{1}`, `{2}`) in `raw_template` for all parameter-dependent relics.
+### Phase 2: Relic Sheet & Asset Parameter Extraction
+1. **Source Asset**: `Guildrun_Data/sharedassets1.assets`
+   - `RelicSheetHolder` (Path ID 60847): Extracts internal Relic IDs (`Relic_504`), Rarity (`Common`, `Rare`, `Epic`, `Legendary`, `Unique`), Class Filters (`Warrior`, `Tank`, `Mage`), and Addressable Icon sprite paths.
+   - `PassiveAbilityHolder` (Path ID 60843): Extracts binary float parameter arrays (`GetFloatParameters`) for asset-defined constant relics (Group 2).
 
 ---
 
-### Phase 3: Group Classification
+### Phase 3: C# Executable Binary Decompilation (`GameAssembly.dll`)
+1. **Source Files**: `GameAssembly.dll` and `Guildrun_Data/il2cpp_data/Metadata/global-metadata.dat`
+2. **Tooling**: `Il2CppInspector` / `Cpp2IL` C# IL2CPP decompiler.
+3. **Extraction Steps**:
+   - Decompile `RelicEffectsProvider` C# partial classes (`RelicEffectsProvider.Common.cs`, `Rare.cs`, `Epic.cs`, `Legendary.cs`, `Unique.cs`, `ActBoss.cs`).
+   - Extract static parameter float arrays from `GetBaseParameters()` for each relic class.
+   - Extract C# parameter binding and formatting rules from `FormatDescription()` methods to identify which array indices map to `{0}`, `{1}`, `{2}` vs internal C# event listener sentinels.
+
+---
+
+### Phase 4: Group Classification & Golden Rule Resolution Engine
+
 All 408 relics in game files are classified into **3 distinct categories**:
 
-| Group | Category Name | Description | Count | Handling in Generation |
-| :--- | :--- | :--- | :--- | :--- |
-| **Group 1** | **Pure Static Text** | Relics with zero `{0}` placeholders and no quest variables. | **36 relics** | Use clean static text from Addressables assets / Wiki. |
-| **Group 2** | **Asset-Defined Constants** | Relics whose parameters are fixed in `.assets` files (resolvable via float offset maps). | **74 relics** | Resolve fixed parameter values into `{0}`, `{1}` placeholders. |
-| **Group 3** | **Code-Defined / Dynamic / Quests** | Relics whose numbers depend on C# code (`RelicEffectsProvider.cs`), live RAM, or quest progress. | **298 relics** | Retain `{0}`, `{1}` placeholders for dynamic Twitch Extension runtime injection. |
-
----
-
-### Phase 4: Parameter Alignment & Wiki Ground-Truth Policy
+| Group | Category Name | Description | Count | Parameter Source | Resolution Rule |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Group 1** | **Pure Static Text** | Relics with zero `{0}` placeholders and no quest variables. | **36 relics** | String Tables | Use localized string directly from Addressables bundle. |
+| **Group 2** | **Pure Asset Constants** | Relics with static parameters defined in `.assets` files without custom C# logic. | **74 relics** | `PassiveAbilityHolder` (`sharedassets1.assets`) | Substitute `GetFloatParameters()` float array 1:1 into `{0}`, `{1}` placeholders. |
+| **Group 3** | **Code-Defined / Dynamic / Quests** | Relics with custom C# logic in `RelicEffectsProvider.cs`. | **298 relics** | `GameAssembly.dll` (`RelicEffectsProvider.cs`) | Execute C# `FormatDescription()` index mapping on `GetBaseParameters()` float arrays. |
 
 > [!IMPORTANT]
-> **Wiki Ground-Truth Policy for Descriptions**:
-> 1. For all relics present on [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/), the active `description` field is populated directly from the Wiki description text.
-> 2. The Unity asset ground-truth template is preserved in `raw_template` with `{0}`, `{1}`, `{2}` placeholders.
-> 3. The original web-scraped baseline is preserved in `scraped_description`.
-> 4. For internal/event relics not present on the Wiki (86 relics), the asset template description or clean scraped text is retained.
-
-1. **Matching & Alignment**:
-   - Match Wiki entries to internal numeric IDs via icon URLs (`/assets/icons/relic/<ID>.webp`) or name cross-referencing.
-
-2. **Substitution Rules**:
-   - `description` = Clean text from `https://guildrun.wiki/relics/`.
-   - `raw_template` = Unity asset template with `{0}`, `{1}` placeholders.
-   - `scraped_description` = Original scraped web baseline.
+> **The Golden Rule for Data Resolution**:
+> 1. **C# Code (`GameAssembly.dll` / `RelicEffectsProvider.cs`) ALWAYS overrides `PassiveAbilityHolder`**.
+>    If a relic has C# logic in `RelicEffectsProvider.cs`, we read its active balance numbers from `GameAssembly.dll`. If it does not, we read its parameters from `PassiveAbilityHolder`.
+> 2. **`guildrun.wiki` Ground Truth Validation**:
+>    For public relics, descriptions are cross-referenced against `https://guildrun.wiki/relics/`, which pre-renders active `GameAssembly.dll` build values.
+> 3. **Zero-Guessing Policy for Un-Scraped Relics**:
+>    If a parameter value is not present in game files or web scrape, retain `{0}`, `{1}` placeholders clean for dynamic runtime binding during live Twitch broadcasts.
 
 ---
 
 ### Phase 5: Verification & Automated Packaging
-1. **Automated Scripts**: `apply_wiki_descriptions_to_database.py` / `fix_no_guessing_in_descriptions.py`.
+1. **Automated Scripts**: `apply_wiki_descriptions_to_database.py` / `tools/build-zip.js`.
 2. **Validation Rules**:
-   - Verify 316 / 316 Wiki relic descriptions matched and updated cleanly.
+   - Verify 408 / 408 relics mapped and resolved cleanly.
    - Maintain `scraped_description`, `raw_template`, and `description` as 3 distinct audit fields per relic.
-3. **Packaging**: Output is saved to `guildrundatabase.js` and `guildrundatabase.new.js`, then packaged via `tools/build-zip.js`.
+3. **Packaging**: Output is saved to `guildrundatabase.js` and `guildrundatabase.new.js`, then packaged into `extension.zip`.
 
 ---
 
@@ -88,14 +82,14 @@ All 408 relics in game files are classified into **3 distinct categories**:
 
 ```json
 {
-  "Relic_6002": {
-    "id": "6002",
-    "name": "Bossy",
-    "description": "Quest: Win 6 combats. Reward: Gain 40 Shards.",
-    "raw_template": "Quest: Win {0} combats. Rewards: Gain {0} Shards.",
-    "scraped_description": "Quest: Win 6 combats. Rewards: Gain 50 Shards.",
+  "Relic_6010": {
+    "id": "6010",
+    "name": "All In",
+    "description": "Gain 45 Shards. Start with Emergency Rewind unavailable.",
+    "raw_template": "Gain {0} Shards. Start with Emergency Rewind unavailable.",
+    "scraped_description": "Gain 40 Shards. Start with Emergency Rewind unavailable.",
     "rarity": "unique",
-    "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6002-8240076fe52f.webp"
+    "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6010-388279bc9572.webp"
   }
 }
 ```
