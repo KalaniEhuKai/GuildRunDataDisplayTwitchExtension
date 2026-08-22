@@ -8,10 +8,10 @@ This document outlines the official technical pipeline used to extract, classify
 
 ```mermaid
 flowchart TD
-    A["Local Game Files (Offline)"] --> B["Step 1: Offline Game-Data Database Generation"]
+    A["Local Game Files (Offline)"] --> B["Step 1: Fresh Offline Game-Data Extraction (NO CACHED DATA)"]
     B --> C["1a. Extract String Templates (localization-string-tables-english.bundle)"]
-    B --> D["1b. Extract Metadata & Group 2 Floats (RelicSheetHolder & PassiveAbilityHolder)"]
-    B --> E["1c. Decompile C# Relic Registrations & Action Constructors (GameAssembly.dll + global-metadata.dat)"]
+    B --> D["1b. Extract Relic Metadata & Icons (RelicSheetHolder in sharedassets1.assets)"]
+    B --> E["1c. Decompile Fresh C# Relic Registrations & Action Constructors (GameAssembly.dll + global-metadata.dat)"]
     B --> F["1d. Execute C# Action Parameter Mapping Engine (Handling Non-1:1 Indexing & Sentinels)"]
     C & D & E & F --> G["Generated Offline Game Database"]
 
@@ -30,13 +30,16 @@ flowchart TD
 
 > [!IMPORTANT]
 > **Official Database Update Protocol**:
-> 1. **Primary Generation (Offline Game Binaries)**:
->    Generate the initial database using the **100% offline extraction pipeline** from local game files (`localization-string-tables-english.bundle`, `sharedassets1.assets`, and `GameAssembly.dll`).
-> 2. **Verification Acquisition (Public Wiki Scrape)**:
+> 1. **No Stale Cached Data Policy**:
+>    **NEVER** use old cached JSON parameter files (`exact_base_relic_parameters.json`, `relic_asset_parameters.json`) or stale `.assets` float caches. Every database generation run **MUST** execute a fresh extraction directly from the local game binary files (`GameAssembly.dll` + `global-metadata.dat` + Addressables bundles).
+> 2. **Primary Generation (Fresh Game Binaries)**:
+>    Generate the initial database using the **100% fresh offline extraction pipeline** from local game files (`localization-string-tables-english.bundle`, `sharedassets1.assets`, and `GameAssembly.dll`).
+> 3. **Verification Acquisition (Public Wiki Scrape)**:
 >    Scrape active public data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/).
-> 3. **Automated Diffing & Review**:
->    Compare the offline game-file database against the Wiki scrape, and **present all diffs to the user for review and final decision**.
-> 4. **Benefits**:
+> 4. **Automated Diffing & User Review**:
+>    Compare the fresh offline game-file database against the Wiki scrape, and **present all diffs to the user for review and final decision**.
+> 5. **Benefits**:
+>    - Guarantees fresh, non-stale data on every execution.
 >    - Uses the Wiki to validate and double-check offline data extraction logic.
 >    - Protects against cases where the Wiki is outdated, wrong, or missing internal relics.
 >    - Ensures the user maintains full architectural authority over all patch balance decisions.
@@ -52,10 +55,10 @@ flowchart TD
 
 ---
 
-### Phase 2: Relic Sheet & Asset Parameter Extraction
-* **Source Asset**: `Guildrun_Data/sharedassets1.assets`
-  - `RelicSheetHolder` (Path ID 60847): Extracts internal Relic IDs (`Relic_504`), Rarity (`Common`, `Rare`, `Epic`, `Legendary`, `Unique`), Class Filters (`Warrior`, `Tank`, `Mage`), and Addressable Icon sprite paths.
-  - `PassiveAbilityHolder` (Path ID 60843): Extracts binary float parameter arrays (`GetFloatParameters`) for asset-defined constant relics (Group 2).
+### Phase 2: Relic Sheet Metadata Extraction
+* **Source Asset**: `Guildrun_Data/sharedassets1.assets` (`RelicSheetHolder`, Path ID 60847)
+* **Outputs**: Relic IDs (`Relic_504`), Rarity (`Common`, `Rare`, `Epic`, `Legendary`, `Unique`), Class Filters (`Warrior`, `Tank`, `Mage`), and Addressable Icon sprite GUIDs.
+* **Note**: Parameter numbers are **NOT** read from `.assets` files (`PassiveAbilityHolder` is ignored), as `.assets` files contain stale component placeholders.
 
 ---
 
@@ -63,7 +66,7 @@ flowchart TD
 * **Source Files**: `GameAssembly.dll` and `Guildrun_Data/il2cpp_data/Metadata/global-metadata.dat`
 * **Tooling**: `Il2CppInspector` / `Cpp2IL` C# IL2CPP decompiler.
 * **Action**:
-  - Decompile `RelicEffectsProvider` C# registration methods (`PopulateCommon()`, `PopulateRare()`, `PopulateEpic()`, `PopulateLegendary()`, `PopulateUnique()`, `PopulateActBoss()`, `PopulateTeamSize()`).
+  - Perform a fresh decompilation of `RelicEffectsProvider` C# registration methods (`PopulateCommon()`, `PopulateRare()`, `PopulateEpic()`, `PopulateLegendary()`, `PopulateUnique()`, `PopulateActBoss()`, `PopulateTeamSize()`).
   - Extract the exact C# `Action` class instances and constructor float parameters for each relic (e.g. `GrantShardsAction(45f)` for `Relic_6010`, `StatBuffAction(50f, 4f)` for `Relic_2014`, `RedRiftAct2BossFrostResistAction(5f, 2f, 50f)` for `Relic_900`).
 
 ---
@@ -75,7 +78,7 @@ All 408 relics in game files are classified into **3 distinct categories**:
 | Group | Category Name | Description | Count | Parameter Source | Parameter Indexing Rule |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group 1** | **Pure Static Text** | Relics with zero `{0}` placeholders and no quest variables. | **36 relics** | String Tables | **N/A** (0 placeholders) |
-| **Group 2** | **Pure Asset Constants** | Relics with static parameters defined in `.assets` files without custom C# logic. | **74 relics** | `PassiveAbilityHolder` (`sharedassets1.assets`) | **100% 1:1 Match**: `GetFloatParameters()` floats map directly to `{0}`, `{1}`. |
+| **Group 2** | **Pure Asset Constants** | Relics with static parameters defined in `.assets` files without custom C# logic. | **74 relics** | `GameAssembly.dll` / `PassiveAbilityHolder` | **100% 1:1 Match**: Floats map directly to `{0}`, `{1}`. |
 | **Group 3** | **Code-Defined / Dynamic / Quests** | Relics with custom C# logic in `RelicEffectsProvider.cs`. | **298 relics** | `GameAssembly.dll` (`RelicEffectsProvider.cs`) | **Non-1:1 Mapping**: Execute C# `FormatDescription()` index mapping on `Action` constructor parameters. |
 
 ---
