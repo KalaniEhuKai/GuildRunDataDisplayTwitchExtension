@@ -3646,7 +3646,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_797": {
       "id": "797",
       "name": "Power of the Well",
-      "description": "Heroes gain {0}% basic stats.",
+      "description": "Heroes gain 10% basic stats.",
       "raw_template": "Heroes gain {0}% basic stats.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_797-cc4fe5d9ab0c.webp",
@@ -3655,7 +3655,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_798": {
       "id": "798",
       "name": "Debt",
-      "description": "At start of combat, Heroes take damage equal to {0}% of their Max HP.",
+      "description": "At start of combat, Heroes take damage equal to 10% of their Max HP.",
       "raw_template": "At start of combat, Heroes take damage equal to {0}% of their Max HP.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_798-48285accbb8a.webp",
@@ -3664,7 +3664,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_799": {
       "id": "799",
       "name": "Strange Yellow Fruit",
-      "description": "Heroes gain {0} Max HP.",
+      "description": "Heroes gain 500 Max HP.",
       "raw_template": "Heroes gain {0} Max HP.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_799-2d6253b27998.webp",
@@ -3673,7 +3673,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_900": {
       "id": "900",
       "name": "The Red Rift",
-      "description": "Enemies gain {0}% basic stats. The Act {1} Boss resists Frost, reducing its effects by {2}%.",
+      "description": "Enemies gain 5% basic stats. The Act 2 Boss resists Frost, reducing its effects by 50%.",
       "raw_template": "Enemies gain {0}% basic stats.\n\nThe Act {1} Boss resists Frost, reducing its effects by {2}%.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_900-1deab3781974.webp",
