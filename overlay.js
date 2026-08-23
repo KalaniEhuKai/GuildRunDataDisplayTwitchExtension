@@ -64,17 +64,28 @@ function initDatabaseCacheAndRemoteSync() {
   syncRemoteDatabase();
 }
 
+function updateVersionBadgeUI(text, statusClass = '') {
+  const badge = $('db-version-badge');
+  if (!badge) return;
+  badge.textContent = text;
+  badge.className = `db-version-badge ${statusClass}`.strip ? `db-version-badge ${statusClass}`.strip() : `db-version-badge ${statusClass}`.trim();
+}
+
 async function syncRemoteDatabase() {
+  const currentVersion = state.database?.metadata?.version || '1.0.0';
+  updateVersionBadgeUI(`v${currentVersion}`);
+
   try {
     const verRes = await fetch(REMOTE_DB_CONFIG.versionUrl, { cache: 'no-cache' });
     if (!verRes.ok) return;
     
     const verData = await verRes.json();
-    const currentVersion = state.database?.metadata?.version || '1.0.0';
     const currentUpdated = state.database?.metadata?.updated || '';
 
     if (verData.version !== currentVersion || verData.updated !== currentUpdated) {
       console.log(`[GuildRunExt] New game balance patch detected (v${verData.version}). Fetching updated database from R2...`);
+      updateVersionBadgeUI(`Syncing v${verData.version}...`, 'syncing');
+
       const dbRes = await fetch(REMOTE_DB_CONFIG.databaseUrl);
       if (dbRes.ok) {
         const freshDb = await dbRes.json();
@@ -86,6 +97,11 @@ async function syncRemoteDatabase() {
             console.warn('[GuildRunExt] Storage full, using RAM database reference.');
           }
           console.log(`[GuildRunExt] Successfully hot-reloaded database to patch v${verData.version}!`);
+          updateVersionBadgeUI(`Updated to v${verData.version}`, 'updated');
+          
+          setTimeout(() => {
+            updateVersionBadgeUI(`v${verData.version}`);
+          }, 2500);
         }
       }
     } else {
