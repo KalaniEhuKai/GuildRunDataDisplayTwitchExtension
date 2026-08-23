@@ -2,6 +2,10 @@
 
 An interactive **Video Overlay extension** for Twitch streams that displays live Guild Run game data (Act, Floor, Relics, Party Deaths, and Challenge Progress). Uses the **Twitch Local Game Data Bridge** to access live stream data.
 
+> [!NOTE]
+> **Third-Party & Unofficial Project Disclaimer**:
+> This software is an independent, third-party open-source project created by community members. It is **not** affiliated with, endorsed by, sponsored by, or officially associated with Guild Run, Twitch Interactive, Cloudflare, Supabase, or any game developers or publishers. All game titles, trademarks, and logos belong to their respective owners.
+
 ---
 
 ## Infrastructure Architecture
