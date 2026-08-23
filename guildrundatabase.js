@@ -3520,7 +3520,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_783": {
       "id": "783",
       "name": "Strange Blue Fruit: Attack Drained",
-      "description": "Heroes lose {1} Attack.",
+      "description": "Heroes lose 12 Attack.",
       "raw_template": "Heroes lose {1} Attack.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_783-321d71b797b3.webp",
@@ -3529,7 +3529,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_784": {
       "id": "784",
       "name": "Strange Blue Fruit: Max HP Drained",
-      "description": "Heroes lose {1} Max HP.",
+      "description": "Heroes lose 100 Max HP.",
       "raw_template": "Heroes lose {1} Max HP.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_784-321d71b797b3.webp",
@@ -3538,7 +3538,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_785": {
       "id": "785",
       "name": "Strange Blue Fruit: Defense Drained",
-      "description": "Heroes lose {1} Defense.",
+      "description": "Heroes lose 15 Defense.",
       "raw_template": "Heroes lose {1} Defense.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_785-321d71b797b3.webp",
@@ -3547,7 +3547,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_786": {
       "id": "786",
       "name": "Strange Blue Fruit: Crit Drained",
-      "description": "Heroes lose {1} Crit.",
+      "description": "Heroes lose 7 Crit.",
       "raw_template": "Heroes lose {1} Crit.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_786-321d71b797b3.webp",
@@ -3556,7 +3556,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_787": {
       "id": "787",
       "name": "Strange Blue Fruit: Attack Speed Drained",
-      "description": "Heroes lose {1} Attack Speed.",
+      "description": "Heroes lose 10 Attack Speed.",
       "raw_template": "Heroes lose {1} Attack Speed.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_787-321d71b797b3.webp",
@@ -3565,7 +3565,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_788": {
       "id": "788",
       "name": "Strange Blue Fruit: Mana Regen Drained",
-      "description": "Heroes lose {1} Mana Regen.",
+      "description": "Heroes lose 2 Mana Regen.",
       "raw_template": "Heroes lose {1} Mana Regen.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_788-321d71b797b3.webp",
@@ -3574,7 +3574,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_789": {
       "id": "789",
       "name": "Strange Blue Fruit: Magic Drained",
-      "description": "Heroes lose {1} Magic",
+      "description": "Heroes lose 12 Magic",
       "raw_template": "Heroes lose {1} Magic",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_789-321d71b797b3.webp",
@@ -3583,7 +3583,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_790": {
       "id": "790",
       "name": "Strange Red Fruit: Attack Boost",
-      "description": "Heroes gain {1} Attack.",
+      "description": "Heroes gain 25 Attack.",
       "raw_template": "Heroes gain {1} Attack.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_790-cc4fe5d9ab0c.webp",
@@ -3592,7 +3592,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_791": {
       "id": "791",
       "name": "Strange Red Fruit: Max HP Boost",
-      "description": "Heroes gain {1} Max HP.",
+      "description": "Heroes gain 200 Max HP.",
       "raw_template": "Heroes gain {1} Max HP.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_791-cc4fe5d9ab0c.webp",
@@ -3601,7 +3601,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_792": {
       "id": "792",
       "name": "Strange Red Fruit: Defense Boost",
-      "description": "Heroes gain {1} Defense.",
+      "description": "Heroes gain 30 Defense.",
       "raw_template": "Heroes gain {1} Defense.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_792-cc4fe5d9ab0c.webp",
@@ -3610,7 +3610,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_793": {
       "id": "793",
       "name": "Strange Red Fruit: Crit Boost",
-      "description": "Heroes gain {1} Crit.",
+      "description": "Heroes gain 15 Crit.",
       "raw_template": "Heroes gain {1} Crit.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_793-cc4fe5d9ab0c.webp",
@@ -3619,7 +3619,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_794": {
       "id": "794",
       "name": "Strange Red Fruit: Attack Speed Boost",
-      "description": "Heroes gain {1} Attack Speed.",
+      "description": "Heroes gain 20 Attack Speed.",
       "raw_template": "Heroes gain {1} Attack Speed.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_794-cc4fe5d9ab0c.webp",
@@ -3628,7 +3628,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_795": {
       "id": "795",
       "name": "Strange Red Fruit: Mana Regen Boost",
-      "description": "Heroes gain {1} Mana Regen.",
+      "description": "Heroes gain 4 Mana Regen.",
       "raw_template": "Heroes gain {1} Mana Regen.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_795-cc4fe5d9ab0c.webp",
@@ -3637,7 +3637,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_796": {
       "id": "796",
       "name": "Strange Red Fruit: Magic Boost",
-      "description": "Heroes gain {1} Magic.",
+      "description": "Heroes gain 25 Magic.",
       "raw_template": "Heroes gain {1} Magic.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_796-cc4fe5d9ab0c.webp",
