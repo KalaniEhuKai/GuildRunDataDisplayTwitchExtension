@@ -3223,7 +3223,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_720": {
       "id": "720",
       "name": "Starter Kit: Instant Shards",
-      "description": "Gain 50 Shards.",
+      "description": "Gain 50* Shards.",
       "raw_template": "Gain {0} Shards.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_720.webp",
@@ -3232,7 +3232,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_723": {
       "id": "723",
       "name": "Starter Kit: Temporary Shard Boost",
-      "description": "For Combat #1 and Combat #2, earn 1 extra Shards per surviving Hero at end of combat.",
+      "description": "For Combat #1* and Combat #2*, earn 1* extra Shards per surviving Hero at end of combat.",
       "raw_template": "For Combat #{0} and Combat #{1}, earn {2} extra Shards per surviving Hero at end of combat.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_723.webp",
@@ -3241,7 +3241,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_724": {
       "id": "724",
       "name": "Starter Kit: Sustained Shard Boost",
-      "description": "Until the Act Boss, earn 1 extra Shard per surviving Hero at end of combat.",
+      "description": "Until the Act Boss, earn 1* extra Shard per surviving Hero at end of combat.",
       "raw_template": "Until the Act Boss, earn {0} extra Shard per surviving Hero at end of combat.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_724.webp",
@@ -3313,7 +3313,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_734": {
       "id": "734",
       "name": "Starter Kit: Temporary Item Discount",
-      "description": "Until Combat #3, items cost 2 less.",
+      "description": "Until Combat #3*, items cost 2* less.",
       "raw_template": "Until Combat #{0}, items cost {1} less.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_734.webp",
@@ -3322,7 +3322,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_736": {
       "id": "736",
       "name": "Starter Kit: Instant Attack Boost",
-      "description": "A Hero permanently gained 10 Attack.",
+      "description": "A Hero permanently gained 10* Attack.",
       "raw_template": "A Hero permanently gained {0} Attack.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_736.webp",
@@ -3331,7 +3331,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_737": {
       "id": "737",
       "name": "Starter Kit: Instant Max HP Boost",
-      "description": "A Hero permanently gained 100 Max HP.",
+      "description": "A Hero permanently gained 100* Max HP.",
       "raw_template": "A Hero permanently gained {0} Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_737.webp",
@@ -3340,7 +3340,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_738": {
       "id": "738",
       "name": "Starter Kit: Instant Defense Boost",
-      "description": "A Hero permanently gained 15 Defense.",
+      "description": "A Hero permanently gained 15* Defense.",
       "raw_template": "A Hero permanently gained {0} Defense.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_738.webp",
@@ -3349,7 +3349,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_739": {
       "id": "739",
       "name": "Starter Kit: Instant Crit Boost",
-      "description": "A Hero permanently gained 10 Crit.",
+      "description": "A Hero permanently gained 10* Crit.",
       "raw_template": "A Hero permanently gained {0} Crit.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_739.webp",
@@ -3358,7 +3358,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_740": {
       "id": "740",
       "name": "Starter Kit: Instant Attack Speed Boost",
-      "description": "A Hero permanently gained 10 Attack Speed.",
+      "description": "A Hero permanently gained 10* Attack Speed.",
       "raw_template": "A Hero permanently gained {0} Attack Speed.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_740.webp",
@@ -3367,7 +3367,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_741": {
       "id": "741",
       "name": "Starter Kit: Instant Mana Regen Boost",
-      "description": "A Hero permanently gained 2 Mana Regen.",
+      "description": "A Hero permanently gained 2* Mana Regen.",
       "raw_template": "A Hero permanently gained {0} Mana Regen.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_741.webp",
@@ -3376,7 +3376,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_742": {
       "id": "742",
       "name": "Starter Kit: Instant Magic Boost",
-      "description": "A Hero permanently gained 15 Magic.",
+      "description": "A Hero permanently gained 15* Magic.",
       "raw_template": "A Hero permanently gained {0} Magic.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_742.webp",
@@ -3385,7 +3385,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_757": {
       "id": "757",
       "name": "Starter Kit: Temporary Attack Growth",
-      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 5 Attack.",
+      "description": "At the start of Combat #1* and Combat #2*, Heroes permanently gain 5* Attack.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Attack.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_757.webp",
@@ -3394,7 +3394,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_758": {
       "id": "758",
       "name": "Starter Kit: Temporary Max HP Growth",
-      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 50 Max HP.",
+      "description": "At the start of Combat #1* and Combat #2*, Heroes permanently gain 50* Max HP.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_758.webp",
@@ -3403,7 +3403,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_759": {
       "id": "759",
       "name": "Starter Kit: Temporary Defense Growth",
-      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 8 Defense.",
+      "description": "At the start of Combat #1* and Combat #2*, Heroes permanently gain 8* Defense.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Defense.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_759.webp",
@@ -3412,7 +3412,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_760": {
       "id": "760",
       "name": "Starter Kit: Temporary Crit Growth",
-      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 5 Crit.",
+      "description": "At the start of Combat #1* and Combat #2*, Heroes permanently gain 5* Crit.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Crit.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_760.webp",
@@ -3421,7 +3421,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_761": {
       "id": "761",
       "name": "Starter Kit: Temporary Attack Speed Growth",
-      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 5 Attack Speed.",
+      "description": "At the start of Combat #1* and Combat #2*, Heroes permanently gain 5* Attack Speed.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Attack Speed.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_761.webp",
@@ -3430,7 +3430,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_762": {
       "id": "762",
       "name": "Starter Kit: Temporary Mana Regen Growth",
-      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 1 Mana Regen.",
+      "description": "At the start of Combat #1* and Combat #2*, Heroes permanently gain 1* Mana Regen.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Mana Regen.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_762.webp",
@@ -3439,7 +3439,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_763": {
       "id": "763",
       "name": "Starter Kit: Temporary Magic Growth",
-      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 8 Magic.",
+      "description": "At the start of Combat #1* and Combat #2*, Heroes permanently gain 8* Magic.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Magic.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_763.webp",
@@ -3448,7 +3448,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_764": {
       "id": "764",
       "name": "Starter Kit: Sustained Attack",
-      "description": "Until the Act Boss, Heroes gain 15 Attack.",
+      "description": "Until the Act Boss, Heroes gain 15* Attack.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Attack.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_764.webp",
@@ -3457,7 +3457,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_771": {
       "id": "771",
       "name": "Starter Kit: Sustained Item Expansion",
-      "description": "Until the Act Boss, Heroes can equip an additional item (Max: 4).",
+      "description": "Until the Act Boss, Heroes can equip an additional item (Max: 4*).",
       "raw_template": "Until the Act Boss, Heroes can equip an additional item (Max: {0}).",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_771.webp",
@@ -3466,7 +3466,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_777": {
       "id": "777",
       "name": "Starter Kit: Sustained Max HP",
-      "description": "Until the Act Boss, Heroes gain 150 Max HP.",
+      "description": "Until the Act Boss, Heroes gain 150* Max HP.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_777.webp",
@@ -3475,7 +3475,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_778": {
       "id": "778",
       "name": "Starter Kit: Sustained Defense",
-      "description": "Until the Act Boss, Heroes gain 20 Defense.",
+      "description": "Until the Act Boss, Heroes gain 20* Defense.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Defense.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_778.webp",
@@ -3484,7 +3484,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_779": {
       "id": "779",
       "name": "Starter Kit: Sustained Crit",
-      "description": "Until the Act Boss, Heroes gain 15 Crit.",
+      "description": "Until the Act Boss, Heroes gain 15* Crit.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Crit.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_779.webp",
@@ -3493,7 +3493,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_780": {
       "id": "780",
       "name": "Starter Kit: Sustained Attack Speed",
-      "description": "Until the Act Boss, Heroes gain 15 Attack Speed.",
+      "description": "Until the Act Boss, Heroes gain 15* Attack Speed.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Attack Speed.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_780.webp",
@@ -3502,7 +3502,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_781": {
       "id": "781",
       "name": "Starter Kit: Sustained Mana Regen",
-      "description": "Until the Act Boss, Heroes gain 3 Mana Regen.",
+      "description": "Until the Act Boss, Heroes gain 3* Mana Regen.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Mana Regen.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_781.webp",
@@ -3511,7 +3511,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_782": {
       "id": "782",
       "name": "Starter Kit: Sustained Magic",
-      "description": "Until the Act Boss, Heroes gain 20 Magic",
+      "description": "Until the Act Boss, Heroes gain 20* Magic",
       "raw_template": "Until the Act Boss, Heroes gain {0} Magic",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_782.webp",
