@@ -38,10 +38,10 @@ function escapeHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
-// Cloudflare R2 Remote Database Hot-Reload Configuration
+// Live Global CDN Remote Database Hot-Reload Configuration (jsDelivr via GitHub)
 const REMOTE_DB_CONFIG = {
-  versionUrl: 'https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/version.json',
-  databaseUrl: 'https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/guildrundatabase.json',
+  versionUrl: 'https://cdn.jsdelivr.net/gh/KalaniEhuKai/GuildRunDataDisplayTwitchExtension@main/version.json',
+  databaseUrl: 'https://cdn.jsdelivr.net/gh/KalaniEhuKai/GuildRunDataDisplayTwitchExtension@main/guildrundatabase.json',
   storageKey: 'guild_run_db_cache'
 };
 
