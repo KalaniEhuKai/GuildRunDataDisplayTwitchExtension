@@ -38,11 +38,72 @@ function escapeHtml(str) {
     .replace(/'/g, '&#39;');
 }
 
+// Cloudflare R2 Remote Database Hot-Reload Configuration
+const REMOTE_DB_CONFIG = {
+  versionUrl: 'https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/version.json',
+  databaseUrl: 'https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/guildrundatabase.json',
+  storageKey: 'guild_run_db_cache'
+};
+
+function initDatabaseCacheAndRemoteSync() {
+  // 1. First, check browser localStorage cache for previously downloaded database
+  try {
+    const cachedStr = localStorage.getItem(REMOTE_DB_CONFIG.storageKey);
+    if (cachedStr) {
+      const cachedDb = JSON.parse(cachedStr);
+      if (cachedDb && cachedDb.relics) {
+        state.database = cachedDb;
+        console.log(`[GuildRunExt] Loaded cached database from localStorage (v${cachedDb.metadata?.version || '1.0.0'}).`);
+      }
+    }
+  } catch (err) {
+    console.warn('[GuildRunExt] Could not parse localStorage database cache:', err);
+  }
+
+  // 2. Non-blocking async check for remote R2 version updates
+  syncRemoteDatabase();
+}
+
+async function syncRemoteDatabase() {
+  try {
+    const verRes = await fetch(REMOTE_DB_CONFIG.versionUrl, { cache: 'no-cache' });
+    if (!verRes.ok) return;
+    
+    const verData = await verRes.json();
+    const currentVersion = state.database?.metadata?.version || '1.0.0';
+    const currentUpdated = state.database?.metadata?.updated || '';
+
+    if (verData.version !== currentVersion || verData.updated !== currentUpdated) {
+      console.log(`[GuildRunExt] New game balance patch detected (v${verData.version}). Fetching updated database from R2...`);
+      const dbRes = await fetch(REMOTE_DB_CONFIG.databaseUrl);
+      if (dbRes.ok) {
+        const freshDb = await dbRes.json();
+        if (freshDb && freshDb.relics) {
+          state.database = freshDb;
+          try {
+            localStorage.setItem(REMOTE_DB_CONFIG.storageKey, JSON.stringify(freshDb));
+          } catch (e) {
+            console.warn('[GuildRunExt] Storage full, using RAM database reference.');
+          }
+          console.log(`[GuildRunExt] Successfully hot-reloaded database to patch v${verData.version}!`);
+        }
+      }
+    } else {
+      console.log(`[GuildRunExt] Database is up to date (v${currentVersion}). Zero network fetch required.`);
+    }
+  } catch (err) {
+    console.warn('[GuildRunExt] Remote database sync skipped:', err);
+  }
+}
+
 function initOverlay() {
-  // 1. Ensure database reference is bound
+  // 1. Ensure database reference is bound (local cache or packed default)
   if (window.GUILD_RUN_DATABASE) {
     state.database = window.GUILD_RUN_DATABASE;
   }
+  
+  // Initialize local storage cache and check remote R2 version
+  initDatabaseCacheAndRemoteSync();
 
   // 2. Listen for Twitch Extension authorization helper
   if (window.Twitch && window.Twitch.ext) {
