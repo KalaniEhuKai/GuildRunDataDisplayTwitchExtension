@@ -82,7 +82,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1008": {
       "id": "1008",
       "name": "Frost Surge",
-      "description": "At start of combat, inflict 15 Frost on all enemies.",
+      "description": "At start of combat, inflict 20 Frost on all enemies.",
       "raw_template": "At start of combat, inflict {0} Frost on all enemies.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1008-6c004aaeb9ad.webp",
@@ -109,7 +109,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1011": {
       "id": "1011",
       "name": "Deceleration Lattice",
-      "description": "After Stall (20), Heroes gain 15 HP/S.",
+      "description": "After Stall (20), Heroes gain 10 HP/S.",
       "raw_template": "After Stall ({0}), Heroes gain {1} HP/S.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1011-71fa81b6f051.webp",
@@ -118,7 +118,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1012": {
       "id": "1012",
       "name": "Acceleration Lattice",
-      "description": "For Rush (10), Heroes gain 25 HP/S.",
+      "description": "For Rush (10), Heroes gain 20 HP/S.",
       "raw_template": "For Rush ({0}), Heroes gain {1} HP/S.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1012-8865dcbee376.webp",
@@ -172,7 +172,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1018": {
       "id": "1018",
       "name": "Poison Vessel",
-      "description": "Quest: Inflict 100 Poison. Reward: Heroes gain 20 Attack Speed and 15 Crit.",
+      "description": "Quest: Inflict 100 Poison. Reward: Heroes gain 100 Attack Speed and 20 Crit.",
       "raw_template": "Quest: Inflict {0} Poison. Reward: Heroes gain {0} Attack Speed and {1} Crit.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1018-3acf8918a96a.webp",
@@ -190,7 +190,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1020": {
       "id": "1020",
       "name": "Frost Vessel",
-      "description": "Quest: Inflict 200 Frost. Reward: Heroes gain 30 Defense and 3 Mana Regen.",
+      "description": "Quest: Inflict 200 Frost. Reward: Heroes gain 200 Defense and 30 Mana Regen.",
       "raw_template": "Quest: Inflict {0} Frost. Reward: Heroes gain {0} Defense and {1} Mana Regen.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1020-f8f8eef47aab.webp",
@@ -199,7 +199,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1021": {
       "id": "1021",
       "name": "Burn Vessel",
-      "description": "Quest: Inflict 300 Burn. Reward: Heroes gain 200 Max HP and 25 Attack.",
+      "description": "Quest: Inflict 300 Burn. Reward: Heroes gain 300 Max HP and 200 Attack.",
       "raw_template": "Quest: Inflict {0} Burn. Reward: Heroes gain {0} Max HP and {1} Attack.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1021-49e5fb6db4f9.webp",
@@ -208,7 +208,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1022": {
       "id": "1022",
       "name": "Shard Vessel",
-      "description": "Quest: Generate 15 Shards. Reward: Heroes gain 20 Crit and 5 Omnivamp.",
+      "description": "Quest: Generate 15 Shards. Reward: Heroes gain 15 Crit and 20 Omnivamp.",
       "raw_template": "Quest: Generate {0} Shards. Reward: Heroes gain {0} Crit and {1} Omnivamp.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1022-966f12353559.webp",
@@ -217,7 +217,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1023": {
       "id": "1023",
       "name": "Deceleration Vessel",
-      "description": "Quest: Trigger Stall 4 times. Reward: Stall abilities trigger 3 seconds faster.",
+      "description": "Quest: Trigger Stall 4 times. Reward: Stall abilities trigger 4 seconds faster.",
       "raw_template": "Quest: Trigger Stall {0} times. Reward: Stall abilities trigger {0} seconds faster.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1023-5983fe468c95.webp",
@@ -226,7 +226,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1024": {
       "id": "1024",
       "name": "Acceleration Vessel",
-      "description": "Quest: Trigger Rush 4 times. Reward: Rush abilities last 2 seconds longer.",
+      "description": "Quest: Trigger Rush 4 times. Reward: Rush abilities last 4 seconds longer.",
       "raw_template": "Quest: Trigger Rush {0} times. Reward: Rush abilities last {0} seconds longer.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1024-fdc5eecbb696.webp",
@@ -235,7 +235,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1025": {
       "id": "1025",
       "name": "Critical Vessel",
-      "description": "Quest: Crit 20 times. Reward: Heroes gain 25 Attack Speed and 5 Omnivamp.",
+      "description": "Quest: Crit 20 times. Reward: Heroes gain 20 Attack Speed and 25 Omnivamp.",
       "raw_template": "Quest: Crit {0} times. Reward: Heroes gain {0} Attack Speed and {1} Omnivamp.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1025-43438145df5a.webp",
@@ -244,7 +244,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1026": {
       "id": "1026",
       "name": "Shield Vessel",
-      "description": "Quest: Apply 2500 Shields. Reward: Heroes gain 30 Magic and 30 Attack.",
+      "description": "Quest: Apply 2500 Shields. Reward: Heroes gain 2500 Magic and 30 Attack.",
       "raw_template": "Quest: Apply {0} Shields. Reward: Heroes gain {0} Magic and {1} Attack.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1026-79e4f3bb572c.webp",
@@ -253,7 +253,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1027": {
       "id": "1027",
       "name": "Unity Vessel",
-      "description": "Quest: Win a combat with 3 or more Heroes of the same Class in play. Reward: Gain 30 Shards.",
+      "description": "Quest: Win a combat with 3 or more Heroes of the same Class in play. Reward: Gain 3 Shards.",
       "raw_template": "Quest: Win a combat with {0} or more Heroes of the same Class in play. Reward: Gain {0} Shards.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1027-b870c9a41226.webp",
@@ -262,7 +262,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1028": {
       "id": "1028",
       "name": "Divergence Vessel",
-      "description": "Quest: Win a combat with 3 or more Heroes in play, where no Class is shared between any two Heroes. Reward: Gain 25 Shards.",
+      "description": "Quest: Win a combat with 3 or more Heroes in play, where no Class is shared between any two Heroes. Reward: Gain 3 Shards.",
       "raw_template": "Quest: Win a combat with {0} or more Heroes in play, where no Class is shared between any two Heroes. Reward: Gain {0} Shards.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1028-b870c9a41226.webp",
@@ -271,7 +271,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_1029": {
       "id": "1029",
       "name": "Victory Vessel",
-      "description": "Quest: Win 3 combats. Reward: Gain 25 Shards.",
+      "description": "Quest: Win 3 combats. Reward: Gain 3 Shards.",
       "raw_template": "Quest: Win {0} combats. Reward: Gain {0} Shards.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_1029-b870c9a41226.webp",
@@ -334,7 +334,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2006": {
       "id": "2006",
       "name": "Assassin's Memento",
-      "description": "At start of combat, gain 5 Shards per Assassin in combat.",
+      "description": "At start of combat, gain 4 Shards per Assassin in combat.",
       "raw_template": "At start of combat, gain {0} Shards per Assassin in combat.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2006-043154945dcc.webp",
@@ -388,7 +388,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2012": {
       "id": "2012",
       "name": "Mage's Memento",
-      "description": "At start of combat, inflict 12 Frost on all enemies per Mage in combat.",
+      "description": "At start of combat, inflict 15 Frost on all enemies per Mage in combat.",
       "raw_template": "At start of combat, inflict {0} Frost on all enemies per Mage in combat.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2012-5142df1bbe96.webp",
@@ -433,7 +433,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2017": {
       "id": "2017",
       "name": "Multiclass Conduit",
-      "description": "Quest: Win a combat with 4 or more combined classes in play. Reward: Get 3 random Crest items. Crest items make a Hero count as having an additional class.",
+      "description": "Quest: Win a combat with 4 or more combined classes in play. Reward: Get 4 random Crest items. Crest items make a Hero count as having an additional class.",
       "raw_template": "Quest: Win a combat with {0} or more combined classes in play. Reward: Get {0} random Crest items. Crest items make a Hero count as having an additional class.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2017-7670027458f8.webp",
@@ -487,7 +487,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2023": {
       "id": "2023",
       "name": "Acceleration Conduit",
-      "description": "Quest: Trigger Rush 6 times. Reward: Rush abilities last 3 seconds longer.",
+      "description": "Quest: Trigger Rush 6 times. Reward: Rush abilities last 6 seconds longer.",
       "raw_template": "Quest: Trigger Rush {0} times. Reward: Rush abilities last {0} seconds longer.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2023-9ed344f48b67.webp",
@@ -496,7 +496,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2024": {
       "id": "2024",
       "name": "Precision Nexus",
-      "description": "On Crit, the Hero that Crit heals 30 and gains 3 Mana.",
+      "description": "On Crit, the Hero that Crit heals 40 and gains 4 Mana.",
       "raw_template": "On Crit, the Hero that Crit heals {0} and gains {1} Mana.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2024-a07e2911da52.webp",
@@ -514,7 +514,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2026": {
       "id": "2026",
       "name": "Precision Conduit",
-      "description": "Quest: Crit 40 times. Reward: On Crit, reduce the target's Defense by 4.",
+      "description": "Quest: Crit 40 times. Reward: On Crit, reduce the target's Defense by 40.",
       "raw_template": "Quest: Crit {0} times. Reward: On Crit, reduce the target's Defense by {0}.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2026-1e8c89e003db.webp",
@@ -541,7 +541,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2029": {
       "id": "2029",
       "name": "Generation Conduit",
-      "description": "Quest: Generate 25 Shards. Reward: On Shards generated, Heroes gain 15 Crit and 500 Shields.",
+      "description": "Quest: Generate 25 Shards. Reward: On Shards generated, Heroes gain 25 Crit and 15 Shields.",
       "raw_template": "Quest: Generate {0} Shards. Reward: On Shards generated, Heroes gain {0} Crit and {1} Shields.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2029-01e768633c78.webp",
@@ -568,7 +568,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2032": {
       "id": "2032",
       "name": "Poison Conduit",
-      "description": "Quest: Inflict 150 Poison. Reward: Whenever a Hero inflicts Poison, they gain 1 Magic and 1 Attack per 2 Poison inflicted.",
+      "description": "Quest: Inflict 200 Poison. Reward: Whenever a Hero inflicts Poison, they gain 200 Magic and 1 Attack per 1 Poison inflicted.",
       "raw_template": "Quest: Inflict {0} Poison. Reward: Whenever a Hero inflicts Poison, they gain {0} Magic and {1} Attack per {2} Poison inflicted.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2032-350f41344482.webp",
@@ -595,7 +595,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2035": {
       "id": "2035",
       "name": "Frost Conduit",
-      "description": "Quest: Inflict 400 Frost. Reward: Whenever a Hero inflicts Frost, they gain 1 Magic and 1 Attack per 4 Frost inflicted.",
+      "description": "Quest: Inflict 400 Frost. Reward: Whenever a Hero inflicts Frost, they gain 400 Magic and 1 Attack per 1 Frost inflicted.",
       "raw_template": "Quest: Inflict {0} Frost. Reward: Whenever a Hero inflicts Frost, they gain {0} Magic and {1} Attack per {2} Frost inflicted.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2035-9c3e6cab747e.webp",
@@ -622,7 +622,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2038": {
       "id": "2038",
       "name": "Burn Conduit",
-      "description": "Quest: Inflict 500 Burn. Reward: Whenever a Hero inflicts Burn, they gain 1 Magic and 1 Attack per 6 Burn inflicted.",
+      "description": "Quest: Inflict 600 Burn. Reward: Whenever a Hero inflicts Burn, they gain 600 Magic and 1 Attack per 1 Burn inflicted.",
       "raw_template": "Quest: Inflict {0} Burn. Reward: Whenever a Hero inflicts Burn, they gain {0} Magic and {1} Attack per {2} Burn inflicted.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2038-819d72626c43.webp",
@@ -649,7 +649,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2041": {
       "id": "2041",
       "name": "Plague Conduit",
-      "description": "Quest: Inflict 750 Debuffs. Reward: Gain 30 Shards.",
+      "description": "Quest: Inflict 750 Debuffs. Reward: Gain 750 Shards.",
       "raw_template": "Quest: Inflict {0} Debuffs. Reward: Gain {0} Shards.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2041-71921bbafa7c.webp",
@@ -676,7 +676,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2044": {
       "id": "2044",
       "name": "Shield Conduit",
-      "description": "Quest: Apply 7500 Shields. Reward: Heroes gain 100 Attack and 100 Magic while Shielded.",
+      "description": "Quest: Apply 7500 Shields. Reward: Heroes gain 7500 Attack and 100 Magic while Shielded.",
       "raw_template": "Quest: Apply {0} Shields. Reward: Heroes gain {0} Attack and {1} Magic while Shielded.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2044-dda1da450c83.webp",
@@ -685,7 +685,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2045": {
       "id": "2045",
       "name": "Combative Codex",
-      "description": "Heroes gain 9 Attack. On combat victory, permanently increase the Attack gained by 6.",
+      "description": "Heroes gain 6 Attack. On combat victory, permanently increase the Attack gained by 6.",
       "raw_template": "Heroes gain {0} Attack.\n\nOn combat victory, permanently increase the Attack gained by {1}.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2045-b9255d95c994.webp",
@@ -694,7 +694,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2046": {
       "id": "2046",
       "name": "Enchanted Codex",
-      "description": "Heroes gain 9 Magic. On combat victory, permanently increase the Magic gained by 6.",
+      "description": "Heroes gain 6 Magic. On combat victory, permanently increase the Magic gained by 6.",
       "raw_template": "Heroes gain {0} Magic.\n\nOn combat victory, permanently increase the Magic gained by {1}.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2046-079ef9b56458.webp",
@@ -703,7 +703,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2047": {
       "id": "2047",
       "name": "Vampiric Codex",
-      "description": "Heroes gain 3 Omnivamp. On combat victory, permanently increase the Omnivamp gained by 2.",
+      "description": "Heroes gain 2 Omnivamp. On combat victory, permanently increase the Omnivamp gained by 2.",
       "raw_template": "Heroes gain {0} Omnivamp.\n\nOn combat victory, permanently increase the Omnivamp gained by {1}.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2047-c3487aa30ae0.webp",
@@ -712,7 +712,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2048": {
       "id": "2048",
       "name": "Vital Codex",
-      "description": "Heroes gain 75 Max HP. On combat victory, permanently increase the Max HP gained by 50.",
+      "description": "Heroes gain 50 Max HP. On combat victory, permanently increase the Max HP gained by 50.",
       "raw_template": "Heroes gain {0} Max HP.\n\nOn combat victory, permanently increase the Max HP gained by {1}.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2048-e2892c86e49b.webp",
@@ -721,7 +721,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2049": {
       "id": "2049",
       "name": "Plated Codex",
-      "description": "Heroes gain 15 Defense. On combat victory, permanently increase the Defense gained by 10.",
+      "description": "Heroes gain 10 Defense. On combat victory, permanently increase the Defense gained by 10.",
       "raw_template": "Heroes gain {0} Defense.\n\nOn combat victory, permanently increase the Defense gained by {1}.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2049-abe850f768c5.webp",
@@ -730,7 +730,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2050": {
       "id": "2050",
       "name": "Precise Codex",
-      "description": "Heroes gain 6 Crit. On combat victory, permanently increase the Crit gained by 4.",
+      "description": "Heroes gain 4 Crit. On combat victory, permanently increase the Crit gained by 4.",
       "raw_template": "Heroes gain {0} Crit.\n\nOn combat victory, permanently increase the Crit gained by {1}.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2050-971a21ce748f.webp",
@@ -739,7 +739,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2051": {
       "id": "2051",
       "name": "Swift Codex",
-      "description": "Heroes gain 8 Attack Speed. On combat victory, permanently increase the Attack Speed gained by 5.",
+      "description": "Heroes gain 5 Attack Speed. On combat victory, permanently increase the Attack Speed gained by 5.",
       "raw_template": "Heroes gain {0} Attack Speed.\n\nOn combat victory, permanently increase the Attack Speed gained by {1}.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2051-c0d5df923abb.webp",
@@ -802,7 +802,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2058": {
       "id": "2058",
       "name": "Violence Conduit",
-      "description": "Quest: Auto attack 150 times. Reward: Each Hero's first auto attack against each enemy gains 750 Crit.",
+      "description": "Quest: Auto attack 200 times. Reward: Each Hero's first auto attack against each enemy gains 200 Crit.",
       "raw_template": "Quest: Auto attack {0} times. Reward: Each Hero's first auto attack against each enemy gains {0} Crit.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2058-fd9ed158e94e.webp",
@@ -811,7 +811,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_2059": {
       "id": "2059",
       "name": "Arcane Conduit",
-      "description": "Quest: Cast 15 Active Abilities. Reward: Heroes gain 25 Starting Mana.",
+      "description": "Quest: Cast 25 Active Abilities. Reward: Heroes gain 25 Starting Mana.",
       "raw_template": "Quest: Cast {0} Active Abilities. Reward: Heroes gain {0} Starting Mana.",
       "rarity": "rare",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_2059-a21bded17d6b.webp",
@@ -829,7 +829,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3001": {
       "id": "3001",
       "name": "Warrior's Sundering Filigree",
-      "description": "For Rush (8), whenever a Warrior Crits an enemy reduce the enemy's Defense by 15.",
+      "description": "For Rush (8), whenever a Warrior Crits an enemy reduce the enemy's Defense by 20.",
       "raw_template": "For Rush ({0}), whenever a Warrior Crits an enemy reduce the enemy's Defense by {1}.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3001-d6eca876bbfb.webp",
@@ -883,7 +883,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3007": {
       "id": "3007",
       "name": "Assassin's Supremacy Filigree",
-      "description": "For Rush (5), Assassins gain 200 Crit and Stealth.",
+      "description": "For Rush (4), Assassins gain 200 Crit and Stealth.",
       "raw_template": "For Rush ({0}), Assassins gain {1} Crit and Stealth.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3007-fcda7a3628e0.webp",
@@ -955,7 +955,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3015": {
       "id": "3015",
       "name": "Perfect Divergence Prism",
-      "description": "At start of combat, if no Heroes in combat share a Class all Heroes gain +25% to all their basic stats.",
+      "description": "At start of combat, if no Heroes in combat share a Class all Heroes gain +33% to all their basic stats.",
       "raw_template": "At start of combat, if no Heroes in combat share a Class all Heroes gain +{0}% to all their basic stats.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3015-2f15475391c9.webp",
@@ -1000,7 +1000,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3020": {
       "id": "3020",
       "name": "Deceleration Ascendancy",
-      "description": "Quest: Trigger Stall 15 times. Reward: Stall abilities trigger 9 seconds faster.",
+      "description": "Quest: Trigger Stall 15 times. Reward: Stall abilities trigger 15 seconds faster.",
       "raw_template": "Quest: Trigger Stall {0} times. Reward: Stall abilities trigger {0} seconds faster.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3020-c05dfb5e0116.webp",
@@ -1009,7 +1009,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3021": {
       "id": "3021",
       "name": "Deceleration Apotheosis",
-      "description": "After Stall (25, 50, and 75), give Heroes +15% to all their basic stats.",
+      "description": "After Stall (25, 50, and 75), give Heroes +20% to all their basic stats.",
       "raw_template": "After Stall ({0}, {1}, and {2}), give Heroes +{3}% to all their basic stats.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3021-97ffcf457b85.webp",
@@ -1027,7 +1027,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3023": {
       "id": "3023",
       "name": "Deceleration Aegis",
-      "description": "After Stall (15, 30, and 45), Heroes gain 700 lasting Shields.",
+      "description": "After Stall (15, 30, and 45), Heroes gain 800 lasting Shields.",
       "raw_template": "After Stall ({0}, {1}, and {2}), Heroes gain {3} lasting Shields.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3023-0f08cf6b48af.webp",
@@ -1045,7 +1045,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3025": {
       "id": "3025",
       "name": "Acceleration Ascendancy",
-      "description": "Quest: Trigger Rush 15 times. Reward: Rush abilities last 4 seconds longer.",
+      "description": "Quest: Trigger Rush 15 times. Reward: Rush abilities last 15 seconds longer.",
       "raw_template": "Quest: Trigger Rush {0} times. Reward: Rush abilities last {0} seconds longer.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3025-3ea4bf4a741c.webp",
@@ -1099,7 +1099,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3031": {
       "id": "3031",
       "name": "Critical Absorption Prism",
-      "description": "On Crit, the Hero that Crit steals 40 Max HP from their target.",
+      "description": "On Crit, the Hero that Crit steals 60 Max HP from their target.",
       "raw_template": "On Crit, the Hero that Crit steals {0} Max HP from their target.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3031-8e862cfd2789.webp",
@@ -1108,7 +1108,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3032": {
       "id": "3032",
       "name": "Critical Ascendancy",
-      "description": "Quest: Crit 100 times. Reward: Each Hero's first auto attack against each enemy gains 1500 Crit and Stuns them for 2 seconds.",
+      "description": "Quest: Crit 100 times. Reward: Each Hero's first auto attack against each enemy gains 100 Crit and Stuns them for 1500 seconds.",
       "raw_template": "Quest: Crit {0} times. Reward: Each Hero's first auto attack against each enemy gains {0} Crit and Stuns them for {1} seconds.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3032-5acff7763011.webp",
@@ -1126,7 +1126,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3034": {
       "id": "3034",
       "name": "Shield Converter",
-      "description": "Whenever a Hero gains Shields from any source but itself, damage the nearest enemy to them for 50% of the Shield applied.",
+      "description": "Whenever a Hero gains Shields from any source but itself, damage the nearest enemy to them for 33% of the Shield applied.",
       "raw_template": "Whenever a Hero gains Shields from any source but itself, damage the nearest enemy to them for {0}% of the Shield applied.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3034-6f181339111c.webp",
@@ -1135,7 +1135,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3035": {
       "id": "3035",
       "name": "Shield Ascendancy",
-      "description": "Quest: Apply 15000 Shields. Reward: Heroes gain +50% Defense and +50% Crit while Shielded.",
+      "description": "Quest: Apply 15000 Shields. Reward: Heroes gain +15000% Defense and +50% Crit while Shielded.",
       "raw_template": "Quest: Apply {0} Shields. Reward: Heroes gain +{0}% Defense and +{1}% Crit while Shielded.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3035-ae6ee6305920.webp",
@@ -1144,7 +1144,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3036": {
       "id": "3036",
       "name": "Shield Investment Filigree",
-      "description": "At start of combat and after Stall (20), spend 1 Shard to apply 50 lasting Shields to all Heroes, then permanently increase the amount of Shields this applies by 250.",
+      "description": "At start of combat and after Stall (20), spend 1 Shard to apply 100 lasting Shields to all Heroes, then permanently increase the amount of Shields this applies by 50.",
       "raw_template": "At start of combat and after Stall ({0}), spend {1} Shard to apply {3} lasting Shields to all Heroes, then permanently increase the amount of Shields this applies by {2}.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3036-c9fa091e49af.webp",
@@ -1162,7 +1162,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3038": {
       "id": "3038",
       "name": "Shard Ascendancy",
-      "description": "Quest: Generate 25 Shards. Reward: On Shards generated, generate 1 more Shard.",
+      "description": "Quest: Generate 25 Shards. Reward: On Shards generated, generate 25 more Shard.",
       "raw_template": "Quest: Generate {0} Shards. Reward: On Shards generated, generate {0} more Shard.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3038-d55cbe6f8314.webp",
@@ -1189,7 +1189,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3041": {
       "id": "3041",
       "name": "Poison Ascendancy",
-      "description": "Quest: Inflict 400 Poison. Reward: The first time each enemy reaches 50 Poison, they lose 33% Max HP, 66% Attack, and {3}% Attack Speed.",
+      "description": "Quest: Inflict 400 Poison. Reward: The first time each enemy reaches 400 Poison, they lose 33% Max HP, 50% Attack, and 50% Attack Speed.",
       "raw_template": "Quest: Inflict {0} Poison. Reward: The first time each enemy reaches {0} Poison, they lose {1}% Max HP, {2}% Attack, and {3}% Attack Speed.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3041-c9bac3ec2b11.webp",
@@ -1216,7 +1216,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3044": {
       "id": "3044",
       "name": "Frost Ascendancy",
-      "description": "Quest: Inflict 800 Frost. Reward: The first time each enemy reaches 75 Frost, Stun them for 2 seconds.",
+      "description": "Quest: Inflict 800 Frost. Reward: The first time each enemy reaches 800 Frost, Stun them for 75 seconds.",
       "raw_template": "Quest: Inflict {0} Frost. Reward: The first time each enemy reaches {0} Frost, Stun them for {1} seconds.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3044-37d8b3c3c759.webp",
@@ -1243,7 +1243,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3047": {
       "id": "3047",
       "name": "Burn Ascendancy",
-      "description": "Quest: Inflict 1200 Burn. Reward: The first time each enemy reaches 100 Burn, inflict 50 Burn on their nearest ally.",
+      "description": "Quest: Inflict 1200 Burn. Reward: The first time each enemy reaches 1200 Burn, inflict 100 Burn on their nearest ally.",
       "raw_template": "Quest: Inflict {0} Burn. Reward: The first time each enemy reaches {0} Burn, inflict {1} Burn on their nearest ally.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3047-f0d5f240a96a.webp",
@@ -1270,7 +1270,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3050": {
       "id": "3050",
       "name": "Plague Ascendancy",
-      "description": "Quest: Inflict 25 Poison, {1} Frost, and {2} Burn on a single enemy. Reward: At start of Combat, inflict 50 Poison, 75 Frost, and 25 Burn on all enemies.",
+      "description": "Quest: Inflict 25 Poison, 50 Frost, and 75 Burn on a single enemy. Reward: At start of Combat, inflict 25 Poison, 50 Frost, and 75 Burn on all enemies.",
       "raw_template": "Quest: Inflict {0} Poison, {1} Frost, and {2} Burn on a single enemy. Reward: At start of Combat, inflict {0} Poison, {1} Frost, and {2} Burn on all enemies.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3050-d3c4a0b824c6.webp",
@@ -1324,7 +1324,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3056": {
       "id": "3056",
       "name": "Alignment Ascendancy",
-      "description": "Quest: Trigger Rush or Stall 25 times. Reward: On Rush or Stall trigger, Heroes gain 15 Attack Speed and 15 Defense.",
+      "description": "Quest: Trigger Rush or Stall 25 times. Reward: On Rush or Stall trigger, Heroes gain 25 Attack Speed and 10 Defense.",
       "raw_template": "Quest: Trigger Rush or Stall {0} times. Reward: On Rush or Stall trigger, Heroes gain {0} Attack Speed and {1} Defense.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3056-a590e38b1cfb.webp",
@@ -1342,7 +1342,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_3058": {
       "id": "3058",
       "name": "Golden Ascendancy",
-      "description": "Quest: Win a combat with 66 or more Shards in your bank. Reward: Get 4 random Crest items. Crest items make a Hero count as having an additional class.",
+      "description": "Quest: Win a combat with 66 or more Shards in your bank. Reward: Get 66 random Crest items. Crest items make a Hero count as having an additional class.",
       "raw_template": "Quest: Win a combat with {0} or more Shards in your bank. Reward: Get {0} random Crest items. Crest items make a Hero count as having an additional class.",
       "rarity": "epic",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_3058-5204a11ae5bd.webp",
@@ -1369,7 +1369,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4000": {
       "id": "4000",
       "name": "Warrior's Bloodshield Engine",
-      "description": "Heroes gain 50 Attack. Whenever a Warrior deals damage, they gain lasting Shields equal to 10% of the damage dealt.",
+      "description": "Heroes gain 50 Attack. Whenever a Warrior deals damage, they gain lasting Shields equal to 15% of the damage dealt.",
       "raw_template": "Heroes gain {0} Attack.\n\nWhenever a Warrior deals damage, they gain lasting Shields equal to {1}% of the damage dealt.",
       "rarity": "legendary",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4000-75edd44c942f.webp",
@@ -1414,7 +1414,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4005": {
       "id": "4005",
       "name": "Mystic's Abundance Engine",
-      "description": "Heroes gain 8 Mana Regen. Whenever a Mystic Shields a Hero, give that Hero lasting Shields equal to 33% of the Shield applied.",
+      "description": "Heroes gain 8 Mana Regen. Whenever a Mystic Shields a Hero, give that Hero lasting Shields equal to 50% of the Shield applied.",
       "raw_template": "Heroes gain {0} Mana Regen.\n\nWhenever a Mystic Shields a Hero, give that Hero lasting Shields equal to {1}% of the Shield applied.",
       "rarity": "legendary",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4005-1d0d8ab860ce.webp",
@@ -1423,7 +1423,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4006": {
       "id": "4006",
       "name": "Mage's Cataclysm Engine",
-      "description": "Heroes gain 50 Magic. Whenever a Mage casts, they inflict Burn and Frost on all enemies in their range equal to 15% of their Magic.",
+      "description": "Heroes gain 50 Magic. Whenever a Mage casts, they inflict Burn and Frost on all enemies in their range equal to 20% of their Magic.",
       "raw_template": "Heroes gain {0} Magic.\n\nWhenever a Mage casts, they inflict Burn and Frost on all enemies in their range equal to {1}% of their Magic.",
       "rarity": "legendary",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4006-d224d1042ca3.webp",
@@ -1432,7 +1432,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4007": {
       "id": "4007",
       "name": "Slaughter Mandate",
-      "description": "Quest: Deal 15000 damage with auto attacks. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Deal 15000 damage with auto attacks. Reward: Increase your team size by 15000 (Max: 1).",
       "raw_template": "Quest: Deal {0} damage with auto attacks. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4007-b7da500bac83.webp",
@@ -1441,7 +1441,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4008": {
       "id": "4008",
       "name": "Arcane Mandate",
-      "description": "Quest: Deal 15000 damage with active abilities. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Deal 15000 damage with active abilities. Reward: Increase your team size by 15000 (Max: 1).",
       "raw_template": "Quest: Deal {0} damage with active abilities. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4008-a11e22a91187.webp",
@@ -1450,7 +1450,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4009": {
       "id": "4009",
       "name": "Shelter Mandate",
-      "description": "Quest: Apply 30000 Shields. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Apply 30000 Shields. Reward: Increase your team size by 30000 (Max: 1).",
       "raw_template": "Quest: Apply {0} Shields. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4009-bacde417300d.webp",
@@ -1459,7 +1459,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4010": {
       "id": "4010",
       "name": "Merchant Mandate",
-      "description": "Quest: Reroll the shop 8 times, then complete a combat. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Reroll the shop 9 times, then complete a combat. Reward: Increase your team size by 9 (Max: 1).",
       "raw_template": "Quest: Reroll the shop {0} times, then complete a combat. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4010-60b900d4906d.webp",
@@ -1468,7 +1468,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4011": {
       "id": "4011",
       "name": "Dominion Mandate",
-      "description": "Quest: Inflict 5000 Debuffs. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Inflict 5000 Debuffs. Reward: Increase your team size by 5000 (Max: 1).",
       "raw_template": "Quest: Inflict {0} Debuffs. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4011-bdd5b31e91d0.webp",
@@ -1477,7 +1477,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4012": {
       "id": "4012",
       "name": "Unity Mandate",
-      "description": "Quest: Win a combat with 4 or more heroes of the same class in combat or in the reserves. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Win a combat with 4 or more heroes of the same class in combat or in the reserves. Reward: Increase your team size by 4 (Max: 1).",
       "raw_template": "Quest: Win a combat with {0} or more heroes of the same class in combat or in the reserves. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4012-27ae5a456bbe.webp",
@@ -1486,7 +1486,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4013": {
       "id": "4013",
       "name": "Omnity Mandate",
-      "description": "Quest: Win a combat with a Hero of all 7 classes in combat or in the reserves. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Win a combat with a Hero of all 7 classes in combat or in the reserves. Reward: Increase your team size by 7 (Max: 1).",
       "raw_template": "Quest: Win a combat with a Hero of all {0} classes in combat or in the reserves. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4013-c1f48654b039.webp",
@@ -1495,7 +1495,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4014": {
       "id": "4014",
       "name": "Greed Mandate",
-      "description": "Quest: Win a combat with 100 or more Shards in your bank. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Win a combat with 100 or more Shards in your bank. Reward: Increase your team size by 100 (Max: 1).",
       "raw_template": "Quest: Win a combat with {0} or more Shards in your bank. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4014-c5f5adbe40f8.webp",
@@ -1504,7 +1504,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4015": {
       "id": "4015",
       "name": "Deceleration Mandate",
-      "description": "Quest: Trigger Stall 25 times. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Trigger Stall 25 times. Reward: Increase your team size by 25 (Max: 1).",
       "raw_template": "Quest: Trigger Stall {0} times. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4015-e0f5eba1b1be.webp",
@@ -1513,7 +1513,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4016": {
       "id": "4016",
       "name": "Acceleration Mandate",
-      "description": "Quest: Trigger Rush 25 times. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Trigger Rush 25 times. Reward: Increase your team size by 25 (Max: 1).",
       "raw_template": "Quest: Trigger Rush {0} times. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4016-b3fa97cb0eef.webp",
@@ -1531,7 +1531,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4018": {
       "id": "4018",
       "name": "Shield Fragmentation Engine",
-      "description": "Whenever an enemy damages a Hero's Shields, deal 250% of the damage back to the source.",
+      "description": "Whenever an enemy damages a Hero's Shields, deal 200% of the damage back to the source.",
       "raw_template": "Whenever an enemy damages a Hero's Shields, deal {0}% of the damage back to the source.",
       "rarity": "legendary",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4018-2d7a816ad88e.webp",
@@ -1594,7 +1594,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4025": {
       "id": "4025",
       "name": "Acceleration Legacy Crystal",
-      "description": "For Rush (8), Heroes gain +1% basic stats for every 2 times you've triggered Rush this game.",
+      "description": "For Rush (6), Heroes gain +1% basic stats for every 2 times you've triggered Rush this game.",
       "raw_template": "For Rush ({0}), Heroes gain +{1}% basic stats for every {2} times you've triggered Rush this game.",
       "rarity": "legendary",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4025-5c10e8d20e6b.webp",
@@ -1639,7 +1639,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4030": {
       "id": "4030",
       "name": "Victory Mandate",
-      "description": "Quest: Win 4 combats. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Win 4 combats. Reward: Increase your team size by 4 (Max: 1).",
       "raw_template": "Quest: Win {0} combats. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4030-4d98de4f10d8.webp",
@@ -1648,7 +1648,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4031": {
       "id": "4031",
       "name": "Ascension Mandate",
-      "description": "Quest: Win a combat with Heroes of 3 or more different ranks in combat. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Win a combat with Heroes of 3 or more different ranks in combat. Reward: Increase your team size by 3 (Max: 1).",
       "raw_template": "Quest: Win a combat with Heroes of {0} or more different ranks in combat. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4031-4d98de4f10d8.webp",
@@ -1657,7 +1657,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4032": {
       "id": "4032",
       "name": "Critical Mandate",
-      "description": "Quest: Crit 200 times. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Crit 200 times. Reward: Increase your team size by 200 (Max: 1).",
       "raw_template": "Quest: Crit {0} times. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4032-4d98de4f10d8.webp",
@@ -1666,7 +1666,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4033": {
       "id": "4033",
       "name": "Temporal Mandate",
-      "description": "Quest: Trigger Rush or Stall 40 times. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Trigger Rush or Stall 40 times. Reward: Increase your team size by 40 (Max: 1).",
       "raw_template": "Quest: Trigger Rush or Stall {0} times. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4033-4d98de4f10d8.webp",
@@ -1675,7 +1675,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_4034": {
       "id": "4034",
       "name": "Desperation Mandate",
-      "description": "Quest: Win a combat with only 1 surviving Hero. Reward: Increase your team size by 1 (Max: 5).",
+      "description": "Quest: Win a combat with only 1 surviving Hero. Reward: Increase your team size by 1 (Max: 1).",
       "raw_template": "Quest: Win a combat with only {0} surviving Hero. Reward: Increase your team size by {0} (Max: {1}).",
       "rarity": "legendary quest",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_4034-4d98de4f10d8.webp",
@@ -1738,7 +1738,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5000": {
       "id": "5000",
       "name": "Rapid Growth",
-      "description": "For Rush (10), enemies have 66% increased stats.",
+      "description": "For Rush (10), enemies have 50% increased stats.",
       "raw_template": "For Rush ({0}), enemies have {1}% increased stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5000.webp",
@@ -1747,7 +1747,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5001": {
       "id": "5001",
       "name": "Steady Growth",
-      "description": "After Stall (15), enemies have 55% increased stats.",
+      "description": "After Stall (15), enemies have 50% increased stats.",
       "raw_template": "After Stall ({0}), enemies have {1}% increased stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5001.webp",
@@ -1756,7 +1756,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5002": {
       "id": "5002",
       "name": "Pain",
-      "description": "Each second, Heroes take damage equal to 7% of their Max HP.",
+      "description": "Each second, Heroes take damage equal to 5% of their Max HP.",
       "raw_template": "Each second, Heroes take damage equal to {0}% of their Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5002.webp",
@@ -1774,7 +1774,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5004": {
       "id": "5004",
       "name": "Decay",
-      "description": "Heroes have 15% decreased basic stats.",
+      "description": "Heroes have 25% decreased basic stats.",
       "raw_template": "Heroes have {0}% decreased basic stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5004.webp",
@@ -1783,7 +1783,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5005": {
       "id": "5005",
       "name": "Immunity",
-      "description": "For Rush (13), enemies are immune to damage.",
+      "description": "For Rush (5), enemies are immune to damage.",
       "raw_template": "For Rush ({0}), enemies are immune to damage.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5005.webp",
@@ -1792,7 +1792,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5011": {
       "id": "5011",
       "name": "Rapid Growth",
-      "description": "For Rush (10), enemies have 66% increased stats.",
+      "description": "For Rush (10), enemies have 50% increased stats.",
       "raw_template": "For Rush ({0}), enemies have {1}% increased stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5011.webp",
@@ -1801,7 +1801,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5012": {
       "id": "5012",
       "name": "Steady Growth",
-      "description": "After Stall (15), enemies have 55% increased stats.",
+      "description": "After Stall (15), enemies have 50% increased stats.",
       "raw_template": "After Stall ({0}), enemies have {1}% increased stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5012.webp",
@@ -1810,7 +1810,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5013": {
       "id": "5013",
       "name": "Pain",
-      "description": "Each second, Heroes take damage equal to 7% of their Max HP.",
+      "description": "Each second, Heroes take damage equal to 5% of their Max HP.",
       "raw_template": "Each second, Heroes take damage equal to {0}% of their Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5013.webp",
@@ -1828,7 +1828,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5015": {
       "id": "5015",
       "name": "Decay",
-      "description": "Heroes have 15% decreased basic stats.",
+      "description": "Heroes have 25% decreased basic stats.",
       "raw_template": "Heroes have {0}% decreased basic stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5015.webp",
@@ -1837,7 +1837,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5016": {
       "id": "5016",
       "name": "Immunity",
-      "description": "For Rush (13), enemies are immune to damage.",
+      "description": "For Rush (5), enemies are immune to damage.",
       "raw_template": "For Rush ({0}), enemies are immune to damage.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5016.webp",
@@ -1873,7 +1873,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5100": {
       "id": "5100",
       "name": "Fighting Form",
-      "description": "Heroes have 25% increased basic stats.",
+      "description": "Heroes have 50% increased basic stats.",
       "raw_template": "Heroes have {0}% increased basic stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5100.webp",
@@ -1900,7 +1900,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5103": {
       "id": "5103",
       "name": "Burning",
-      "description": "At start of combat, inflict Burn on all Heroes equal to 3% of their Max HP.",
+      "description": "At start of combat, inflict Burn on all Heroes equal to 10% of their Max HP.",
       "raw_template": "At start of combat, inflict Burn on all Heroes equal to {0}% of their Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5103.webp",
@@ -1909,7 +1909,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5104": {
       "id": "5104",
       "name": "Hunted",
-      "description": "Heroes have -50% Defense.",
+      "description": "Heroes have -20% Defense.",
       "raw_template": "Heroes have -{0}% Defense.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5104.webp",
@@ -1918,7 +1918,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5105": {
       "id": "5105",
       "name": "Stunned",
-      "description": "At start of combat, Heroes are Stunned for 6 seconds.",
+      "description": "At start of combat, Heroes are Stunned for 3 seconds.",
       "raw_template": "At start of combat, Heroes are Stunned for {0} seconds.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5105.webp",
@@ -1927,7 +1927,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5106": {
       "id": "5106",
       "name": "Rested",
-      "description": "Heroes have 10% increased basic stats.",
+      "description": "Heroes have 25% increased basic stats.",
       "raw_template": "Heroes have {0}% increased basic stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5106.webp",
@@ -1936,7 +1936,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5107": {
       "id": "5107",
       "name": "Damaged",
-      "description": "At start of combat, Heroes take damage equal to 25% of their Max HP.",
+      "description": "At start of combat, Heroes take damage equal to 15% of their Max HP.",
       "raw_template": "At start of combat, Heroes take damage equal to {0}% of their Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5107.webp",
@@ -1945,7 +1945,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5108": {
       "id": "5108",
       "name": "Flaming",
-      "description": "At start of combat, inflict Burn on all Heroes equal to {0}% of their Max HP.",
+      "description": "At start of combat, inflict Burn on all Heroes equal to 10% of their Max HP.",
       "raw_template": "At start of combat, inflict Burn on all Heroes equal to {0}% of their Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5108.webp",
@@ -1954,7 +1954,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5109": {
       "id": "5109",
       "name": "Sharpened",
-      "description": "Heroes gain {0} Attack, {1} Attack Speed, and {2} Crit.",
+      "description": "Heroes gain 15 Attack, 15 Attack Speed, and 15 Crit.",
       "raw_template": "Heroes gain {0} Attack, {1} Attack Speed, and {2} Crit.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5109.webp",
@@ -1972,7 +1972,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5110": {
       "id": "5110",
       "name": "Hardened",
-      "description": "Heroes gain {0} Max HP and {1} Defense.",
+      "description": "Heroes gain 150 Max HP and 15 Defense.",
       "raw_template": "Heroes gain {0} Max HP and {1} Defense.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5110.webp",
@@ -1981,7 +1981,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5111": {
       "id": "5111",
       "name": "Focused",
-      "description": "Heroes gain {0} Magic and {1} Mana Regen.",
+      "description": "Heroes gain 20 Magic and 3 Mana Regen.",
       "raw_template": "Heroes gain {0} Magic and {1} Mana Regen.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5111.webp",
@@ -1990,7 +1990,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5112": {
       "id": "5112",
       "name": "Cost of Knowledge",
-      "description": "Heroes have {0}% decreased basic stats.",
+      "description": "Heroes have 15% decreased basic stats.",
       "raw_template": "Heroes have {0}% decreased basic stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5112.webp",
@@ -1999,7 +1999,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5113": {
       "id": "5113",
       "name": "The Rift Puppy's Cry",
-      "description": "Gain {0} additional Shards for killing the Act Boss.",
+      "description": "Gain 50 additional Shards for killing the Act Boss.",
       "raw_template": "Gain {0} additional Shards for killing the Act Boss.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5113.webp",
@@ -2008,7 +2008,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5114": {
       "id": "5114",
       "name": "The Etched Path",
-      "description": "Get {0} when this expires.",
+      "description": "Get a Random Item when this expires.",
       "raw_template": "Get {0} when this expires.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5114.webp",
@@ -2017,7 +2017,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5115": {
       "id": "5115",
       "name": "The Rift Puppy",
-      "description": "At start of combat, Heroes take damage equal to {0}% of their Max HP.",
+      "description": "At start of combat, Heroes take damage equal to 10% of their Max HP.",
       "raw_template": "At start of combat, Heroes take damage equal to {0}% of their Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5115.webp",
@@ -2026,7 +2026,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5116": {
       "id": "5116",
       "name": "The Jagged Chasm",
-      "description": "Heroes lose {0}% basic stats. Combats rewards {1} more Shards per victory.",
+      "description": "Heroes lose 15% basic stats. Combats rewards 20 more Shards per victory.",
       "raw_template": "Heroes lose {0}% basic stats.\n\nCombats rewards {1} more Shards per victory.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5116.webp",
@@ -2035,7 +2035,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5117": {
       "id": "5117",
       "name": "The Jagged Divide",
-      "description": "Heroes lose {0}% basic stats. Get {1} when this expires.",
+      "description": "Heroes lose 15% basic stats. Get a Rare Item when this expires.",
       "raw_template": "Heroes lose {0}% basic stats.\n\nGet {1} when this expires.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5117.webp",
@@ -2044,7 +2044,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5118": {
       "id": "5118",
       "name": "The Fairy Ring",
-      "description": "At start of combat, inflict Poison on all Heroes equal to {0}% of their Max HP. Get {1} when this expires.",
+      "description": "At start of combat, inflict Poison on all Heroes equal to 20% of their Max HP. Get a Legendary Item when this expires.",
       "raw_template": "At start of combat, inflict Poison on all Heroes equal to {0}% of their Max HP.\n\nGet {1} when this expires.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5118.webp",
@@ -2053,7 +2053,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5119": {
       "id": "5119",
       "name": "The Fairy Ring",
-      "description": "Earn no Shards for combat victory. Get {1} when this expires.",
+      "description": "Earn no Shards for combat victory. Get a Legendary Item when this expires.",
       "raw_template": "Earn no Shards for combat victory.\n\nGet {1} when this expires.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5119.webp",
@@ -2062,7 +2062,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5120": {
       "id": "5120",
       "name": "The Well of Temptation",
-      "description": "Heroes gain {0}% basic stats.",
+      "description": "Heroes gain 25% basic stats.",
       "raw_template": "Heroes gain {0}% basic stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5120.webp",
@@ -2071,7 +2071,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5121": {
       "id": "5121",
       "name": "The Debtor",
-      "description": "Earn {0} fewer Shards for combat victory.",
+      "description": "Earn 10 fewer Shards for combat victory.",
       "raw_template": "Earn {0} fewer Shards for combat victory.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5121.webp",
@@ -2080,7 +2080,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5122": {
       "id": "5122",
       "name": "The Debtor",
-      "description": "Earn {0} fewer Shards for combat victory.",
+      "description": "Earn 15 fewer Shards for combat victory.",
       "raw_template": "Earn {0} fewer Shards for combat victory.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5122.webp",
@@ -2089,7 +2089,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5123": {
       "id": "5123",
       "name": "The Cursed Urn",
-      "description": "Earn {0} fewer Shards for combat victory.",
+      "description": "Earn 20 fewer Shards for combat victory.",
       "raw_template": "Earn {0} fewer Shards for combat victory.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5123.webp",
@@ -2098,7 +2098,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5124": {
       "id": "5124",
       "name": "The Nest",
-      "description": "Get {0} when this expires.",
+      "description": "Get an Epic Item when this expires.",
       "raw_template": "Get {0} when this expires.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5124.webp",
@@ -2107,7 +2107,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5125": {
       "id": "5125",
       "name": "The Well of Temptation",
-      "description": "Earn {0} fewer Shards for combat victory.",
+      "description": "Earn 15 fewer Shards for combat victory.",
       "raw_template": "Earn {0} fewer Shards for combat victory.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5125.webp",
@@ -2116,7 +2116,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5126": {
       "id": "5126",
       "name": "The Etched Path",
-      "description": "Get {0} when this expires.",
+      "description": "Get an Epic Item when this expires.",
       "raw_template": "Get {0} when this expires.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5126.webp",
@@ -2125,7 +2125,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5127": {
       "id": "5127",
       "name": "The Rift Puppy",
-      "description": "At start of combat, Heroes take damage equal to {0}% of their Max HP.",
+      "description": "At start of combat, Heroes take damage equal to 15% of their Max HP.",
       "raw_template": "At start of combat, Heroes take damage equal to {0}% of their Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5127.webp",
@@ -2134,7 +2134,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5128": {
       "id": "5128",
       "name": "Strange Yellow Fruit",
-      "description": "At start of combat, Heroes are Stunned for {0} seconds. Heroes gain {1} Max HP when this expires.",
+      "description": "At start of combat, Heroes are Stunned for 3 seconds. Heroes gain 300 Max HP when this expires.",
       "raw_template": "At start of combat, Heroes are Stunned for {0} seconds.\n\nHeroes gain {1} Max HP when this expires.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5128.webp",
@@ -2152,7 +2152,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_519": {
       "id": "519",
       "name": "Tank's Readiness Banner",
-      "description": "Tank's Stall abilities trigger 8 seconds faster.",
+      "description": "Tank's Stall abilities trigger 6 seconds faster.",
       "raw_template": "Tank's Stall abilities trigger {0} seconds faster.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_519-8fcaeea13980.webp",
@@ -2161,7 +2161,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_521": {
       "id": "521",
       "name": "Tank's Patience Banner",
-      "description": "After Stall (15), Tanks permanently gain 8 Defense.",
+      "description": "After Stall (15), Tanks permanently gain 5 Defense.",
       "raw_template": "After Stall ({0}), Tanks permanently gain {1} Defense.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_521-ef63bb7b128b.webp",
@@ -2170,7 +2170,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_526": {
       "id": "526",
       "name": "Tank's Poisonplate Banner",
-      "description": "Whenever a Tank is auto attacked, they apply 2 Poison to the attacker.",
+      "description": "Whenever a Tank is auto attacked, they apply 1 Poison to the attacker.",
       "raw_template": "Whenever a Tank is auto attacked, they apply {0} Poison to the attacker.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_526-99cefacb7b68.webp",
@@ -2224,7 +2224,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_541": {
       "id": "541",
       "name": "Vanguard's Flameplate Banner",
-      "description": "Whenever a Vanguard is auto attacked, they inflict 4 Burn on the attacker.",
+      "description": "Whenever a Vanguard is auto attacked, they inflict 3 Burn on the attacker.",
       "raw_template": "Whenever a Vanguard is auto attacked, they inflict {0} Burn on the attacker.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_541-74f4aacdd19c.webp",
@@ -2233,7 +2233,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_542": {
       "id": "542",
       "name": "Vanguard's Flamefists Banner",
-      "description": "Whenever a Vanguard auto attacks, they inflict 4 Burn on their target.",
+      "description": "Whenever a Vanguard auto attacks, they inflict 3 Burn on their target.",
       "raw_template": "Whenever a Vanguard auto attacks, they inflict {0} Burn on their target.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_542-a2ead7646bf3.webp",
@@ -2269,7 +2269,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5500": {
       "id": "5500",
       "name": "Single Combat",
-      "description": "Defeat the Forest Golem in single combat to gain {0} Shards. To swap Heroes, drag a Hero from the Reserves on top of your current one.",
+      "description": "Defeat the Forest Golem in single combat to gain 40 Shards. To swap Heroes, drag a Hero from the Reserves on top of your current one.",
       "raw_template": "Defeat the Forest Golem in single combat to gain {0} Shards.\n\nTo swap Heroes, drag a Hero from the Reserves on top of your current one.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5500.webp",
@@ -2278,7 +2278,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5501": {
       "id": "5501",
       "name": "Single Combat",
-      "description": "Defeat the Forest Golem in single combat to get {0}. To swap Heroes, drag a Hero from the Reserves on top of your current one.",
+      "description": "Defeat the Forest Golem in single combat to get a Rare Item. To swap Heroes, drag a Hero from the Reserves on top of your current one.",
       "raw_template": "Defeat the Forest Golem in single combat to get {0}.\n\nTo swap Heroes, drag a Hero from the Reserves on top of your current one.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5501.webp",
@@ -2287,7 +2287,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5502": {
       "id": "5502",
       "name": "Single Combat",
-      "description": "Defeat the Forest Golem in single combat to get {0}. To swap Heroes, drag a Hero from the Reserves on top of your current one.",
+      "description": "Defeat the Forest Golem in single combat to get an Epic Item. To swap Heroes, drag a Hero from the Reserves on top of your current one.",
       "raw_template": "Defeat the Forest Golem in single combat to get {0}.\n\nTo swap Heroes, drag a Hero from the Reserves on top of your current one.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5502.webp",
@@ -2296,7 +2296,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5503": {
       "id": "5503",
       "name": "Endurance",
-      "description": "Survive for {0} seconds to gain {1} Shards. Enemies in this combat are immune to damage.",
+      "description": "Survive for 30 seconds to gain 50 Shards. Enemies in this combat are immune to damage.",
       "raw_template": "Survive for {0} seconds to gain {1} Shards.\n\nEnemies in this combat are immune to damage.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5503.webp",
@@ -2305,7 +2305,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5504": {
       "id": "5504",
       "name": "Endurance",
-      "description": "Survive for {0} seconds to gain {1} Shards. Enemies in this combat are immune to damage.",
+      "description": "Survive for 45 seconds to gain 75 Shards. Enemies in this combat are immune to damage.",
       "raw_template": "Survive for {0} seconds to gain {1} Shards.\n\nEnemies in this combat are immune to damage.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5504.webp",
@@ -2314,7 +2314,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5505": {
       "id": "5505",
       "name": "Endurance",
-      "description": "Survive for {0} seconds to gain {1} Shards. Enemies in this combat are immune to damage.",
+      "description": "Survive for 60 seconds to gain 100 Shards. Enemies in this combat are immune to damage.",
       "raw_template": "Survive for {0} seconds to gain {1} Shards.\n\nEnemies in this combat are immune to damage.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5505.webp",
@@ -2323,7 +2323,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5506": {
       "id": "5506",
       "name": "Demolition",
-      "description": "Kill the Turtle in under {0} seconds to gain {1} Shards.",
+      "description": "Kill the Turtle in under 20 seconds to gain 40 Shards.",
       "raw_template": "Kill the Turtle in under {0} seconds to gain {1} Shards.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5506.webp",
@@ -2332,7 +2332,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5507": {
       "id": "5507",
       "name": "Demolition",
-      "description": "Kill the Turtle in under {0} seconds to gain {1} Shards.",
+      "description": "Kill the Turtle in under 30 seconds to gain 60 Shards.",
       "raw_template": "Kill the Turtle in under {0} seconds to gain {1} Shards.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5507.webp",
@@ -2341,7 +2341,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5508": {
       "id": "5508",
       "name": "Demolition",
-      "description": "Kill the Turtle in under {0} seconds to gain {1} Shards.",
+      "description": "Kill the Turtle in under 40 seconds to gain 80 Shards.",
       "raw_template": "Kill the Turtle in under {0} seconds to gain {1} Shards.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5508.webp",
@@ -2350,7 +2350,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5509": {
       "id": "5509",
       "name": "Rematch",
-      "description": "Defeat the boss in 1v1 combat to gain {0}. The Hero has {1}% reduced basic stats.",
+      "description": "Defeat the boss in 1v1 combat to gain a Legendary Item. The Hero has 25% reduced basic stats.",
       "raw_template": "Defeat the boss in 1v1 combat to gain {0}.\n\nThe Hero has {1}% reduced basic stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5509.webp",
@@ -2368,7 +2368,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5510": {
       "id": "5510",
       "name": "Rematch",
-      "description": "Defeat the boss in under {0} seconds to gain {1}.",
+      "description": "Defeat the boss in under 25 seconds to gain an Epic Item.",
       "raw_template": "Defeat the boss in under {0} seconds to gain {1}.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5510.webp",
@@ -2377,7 +2377,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_5511": {
       "id": "5511",
       "name": "Rematch",
-      "description": "Defeat the boss to gain {0}. Heroes have {1}% reduced basic stats.",
+      "description": "Defeat the boss to gain a Relic. Heroes have 33% reduced basic stats.",
       "raw_template": "Defeat the boss to gain {0}.\n\nHeroes have {1}% reduced basic stats.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_5511.webp",
@@ -2404,7 +2404,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_566": {
       "id": "566",
       "name": "Duelist's Toxin Banner",
-      "description": "Whenever a Duelist auto attacks, they inflict 2 Poison on their target.",
+      "description": "Whenever a Duelist auto attacks, they inflict 1 Poison on their target.",
       "raw_template": "Whenever a Duelist auto attacks, they inflict {0} Poison on their target.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_566-798098430ad5.webp",
@@ -2431,7 +2431,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_571": {
       "id": "571",
       "name": "Duelist's Outbreak Banner",
-      "description": "Whenever a Duelist auto attacks, they deal 20 bonus damage per type of Debuff on their target.",
+      "description": "Whenever a Duelist auto attacks, they deal 1 bonus damage per type of Debuff on their target.",
       "raw_template": "Whenever a Duelist auto attacks, they deal {0} bonus damage per type of Debuff on their target.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_571-e30981f87031.webp",
@@ -2485,7 +2485,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_595": {
       "id": "595",
       "name": "Mage's Elemental Banner",
-      "description": "Whenever a Mage casts, all enemies in their range take 6 damage per Frost and 3 damage per Burn they have.",
+      "description": "Whenever a Mage casts, all enemies in their range take 4 damage per Frost and 2 damage per Burn they have.",
       "raw_template": "Whenever a Mage casts, all enemies in their range take {0} damage per Frost and {1} damage per Burn they have.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_595-f2574e3f4b85.webp",
@@ -2494,7 +2494,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_596": {
       "id": "596",
       "name": "Mage's Inferno Banner",
-      "description": "Whenever a Mage casts, they inflict Burn on their target equal to 150% of the Mana spent.",
+      "description": "Whenever a Mage casts, they inflict Burn on their target equal to 100% of the Mana spent.",
       "raw_template": "Whenever a Mage casts, they inflict Burn on their target equal to {0}% of the Mana spent.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_596-cdf77158add7.webp",
@@ -2512,7 +2512,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_6001": {
       "id": "6001",
       "name": "Starter Bundle",
-      "description": "Gain a random common item, a random common relic, and 3 Shards.",
+      "description": "Gain a random common item, a random common relic, and 5 Shards.",
       "raw_template": "Gain a random common item, a random common relic, and {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6001-e7bf14552af2.webp",
@@ -2521,7 +2521,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_6002": {
       "id": "6002",
       "name": "Bossy",
-      "description": "Quest: Win 6 combats. Reward: Gain 40 Shards.",
+      "description": "Quest: Win 6 combats. Reward: Gain 6 Shards.",
       "raw_template": "Quest: Win {0} combats. Reward: Gain {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6002-8240076fe52f.webp",
@@ -2530,7 +2530,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_6003": {
       "id": "6003",
       "name": "Shard Pouch",
-      "description": "Gain 12 Shards.",
+      "description": "Gain 15 Shards.",
       "raw_template": "Gain {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6003-56f361ad8a33.webp",
@@ -2539,7 +2539,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_6004": {
       "id": "6004",
       "name": "Item Windfall",
-      "description": "Get 3 random common items.",
+      "description": "Get 5 random common items.",
       "raw_template": "Get {0} random common items.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6004-39bebe1d9e9f.webp",
@@ -2593,7 +2593,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_601": {
       "id": "601",
       "name": "Mage's Enlightenment Banner",
-      "description": "After Stall (15), Mages permanently gain 10 Magic.",
+      "description": "After Stall (15), Mages permanently gain 6 Magic.",
       "raw_template": "After Stall ({0}), Mages permanently gain {1} Magic.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_601-bf8010806ac7.webp",
@@ -2602,7 +2602,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_6010": {
       "id": "6010",
       "name": "All In",
-      "description": "Gain 45 Shards. Start with Emergency Rewind unavailable.",
+      "description": "Gain 40 Shards. Start with Emergency Rewind unavailable.",
       "raw_template": "Gain {0} Shards.\n\nStart with Emergency Rewind unavailable.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6010-40c006e38475.webp",
@@ -2611,7 +2611,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_6011": {
       "id": "6011",
       "name": "DummyRelicDontUse",
-      "description": "Dummy Relic! Use Relic_{0}.",
+      "description": "Dummy Relic! Use Relic_N/A.",
       "raw_template": "Dummy Relic! Use Relic_{0}.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6011.webp",
@@ -2647,7 +2647,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_6015": {
       "id": "6015",
       "name": "Stability System",
-      "description": "Emergency Rewind starts with 25 more Shards.",
+      "description": "Emergency Rewind starts with 30 more Shards.",
       "raw_template": "Emergency Rewind starts with {0} more Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6015-0416ee22b7bd.webp",
@@ -2998,7 +2998,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_700": {
       "id": "700",
       "name": "Poison Bauble",
-      "description": "At start of combat, inflict 10 Poison on all enemies.",
+      "description": "At start of combat, inflict 7 Poison on all enemies.",
       "raw_template": "At start of combat, inflict {0} Poison on all enemies.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_700-f03d889c81b1.webp",
@@ -3007,7 +3007,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_7000": {
       "id": "7000",
       "name": "Demon's Fury",
-      "description": "Whenever an enemy reaches 50% remaining Max HP, it gains 20 Attack Speed and Shields equal to 10% of its Max HP.",
+      "description": "Whenever an enemy reaches 50% remaining Max HP, it gains 25 Attack Speed and Shields equal to 20% of its Max HP.",
       "raw_template": "Whenever an enemy reaches {0}% remaining Max HP, it gains {1} Attack Speed and Shields equal to {2}% of its Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_7000.webp",
@@ -3016,7 +3016,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_7001": {
       "id": "7001",
       "name": "Hydra's Healing",
-      "description": "At start of combat, enemies gain 1 HP/S per 150 Max HP they have.",
+      "description": "At start of combat, enemies gain 5 HP/S per 100 Max HP they have.",
       "raw_template": "At start of combat, enemies gain {0} HP/S per {1} Max HP they have.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_7001.webp",
@@ -3025,7 +3025,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_7002": {
       "id": "7002",
       "name": "Fire Dragon's Flame",
-      "description": "At start of combat, inflict 18 Burn on all Heroes. On combat victory, permanently increase the amount of Burn this inflicts by 4.",
+      "description": "At start of combat, inflict 10 Burn on all Heroes. On combat victory, permanently increase the amount of Burn this inflicts by 5.",
       "raw_template": "At start of combat, inflict {0} Burn on all Heroes.\nOn combat victory, permanently increase the amount of Burn this inflicts by {1}.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_7002.webp",
@@ -3034,7 +3034,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_7003": {
       "id": "7003",
       "name": "Frost Dragon's Chill",
-      "description": "At start of combat, inflict 8 Frost on all Heroes. On combat victory, permanently increase the amount of Frost this inflicts by 3.",
+      "description": "At start of combat, inflict 10 Frost on all Heroes. On combat victory, permanently increase the amount of Frost this inflicts by 5.",
       "raw_template": "At start of combat, inflict {0} Frost on all Heroes.\nOn combat victory, permanently increase the amount of Frost this inflicts by {1}.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_7003.webp",
@@ -3043,7 +3043,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_7004": {
       "id": "7004",
       "name": "Poison Dragon's Venom",
-      "description": "At start of combat, inflict 12 Poison on all Heroes. On combat victory, permanently increase the amount of Poison this inflicts by 2.",
+      "description": "At start of combat, inflict 10 Poison on all Heroes. On combat victory, permanently increase the amount of Poison this inflicts by 5.",
       "raw_template": "At start of combat, inflict {0} Poison on all Heroes.\nOn combat victory, permanently increase the amount of Poison this inflicts by {1}.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_7004.webp",
@@ -3052,7 +3052,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_701": {
       "id": "701",
       "name": "Poison Accumulator",
-      "description": "Quest: Inflict 50 Poison. Reward: Gain 15 Shards.",
+      "description": "Quest: Inflict 50 Poison. Reward: Gain 50 Shards.",
       "raw_template": "Quest: Inflict {0} Poison. Reward: Gain {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_701-d3df29b64d8c.webp",
@@ -3070,7 +3070,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_703": {
       "id": "703",
       "name": "Frost Accumulator",
-      "description": "Quest: Inflict 100 Frost. Reward: Gain 15 Shards.",
+      "description": "Quest: Inflict 100 Frost. Reward: Gain 100 Shards.",
       "raw_template": "Quest: Inflict {0} Frost. Reward: Gain {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_703-644a1263cd48.webp",
@@ -3079,7 +3079,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_704": {
       "id": "704",
       "name": "Burn Bauble",
-      "description": "At start of combat, inflict 20 Burn on all enemies.",
+      "description": "At start of combat, inflict 15 Burn on all enemies.",
       "raw_template": "At start of combat, inflict {0} Burn on all enemies.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_704-0cd07c998ae4.webp",
@@ -3088,7 +3088,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_705": {
       "id": "705",
       "name": "Burn Accumulator",
-      "description": "Quest: Inflict 150 Burn. Reward: Gain 15 Shards.",
+      "description": "Quest: Inflict 150 Burn. Reward: Gain 150 Shards.",
       "raw_template": "Quest: Inflict {0} Burn. Reward: Gain {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_705-d200db728abc.webp",
@@ -3106,7 +3106,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_707": {
       "id": "707",
       "name": "Plague Collector",
-      "description": "Quest: Inflict 250 Debuffs. Reward: Gain 15 Shards.",
+      "description": "Quest: Inflict 250 Debuffs. Reward: Gain 250 Shards.",
       "raw_template": "Quest: Inflict {0} Debuffs. Reward: Gain {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_707-a3d90091cf17.webp",
@@ -3115,7 +3115,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_708": {
       "id": "708",
       "name": "Shield Fluctuator",
-      "description": "Heroes gain 20 Crit and 5 Mana Regen while Shielded.",
+      "description": "Heroes gain 15 Crit and 4 Mana Regen while Shielded.",
       "raw_template": "Heroes gain {0} Crit and {1} Mana Regen while Shielded.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_708-df58ce6a9a13.webp",
@@ -3133,7 +3133,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_710": {
       "id": "710",
       "name": "Shield Accumulator",
-      "description": "Quest: Apply 1250 Shields. Reward: Gain 15 Shards.",
+      "description": "Quest: Apply 1250 Shields. Reward: Gain 1250 Shards.",
       "raw_template": "Quest: Apply {0} Shields. Reward: Gain {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_710-9322ddd79c25.webp",
@@ -3151,7 +3151,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_712": {
       "id": "712",
       "name": "Acceleration Resonator",
-      "description": "On Rush trigger, Heroes gain 200 Shields.",
+      "description": "On Rush trigger, Heroes gain 250 Shields.",
       "raw_template": "On Rush trigger, Heroes gain {0} Shields.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_712-e31b23d6ccd5.webp",
@@ -3160,7 +3160,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_713": {
       "id": "713",
       "name": "Acceleration Accumulator",
-      "description": "Quest: Trigger Rush 2 times. Reward: Rush abilities last 1 second longer.",
+      "description": "Quest: Trigger Rush 3 times. Reward: Rush abilities last 3 second longer.",
       "raw_template": "Quest: Trigger Rush {0} times. Reward: Rush abilities last {0} second longer.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_713-073d3d85e3fe.webp",
@@ -3187,7 +3187,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_716": {
       "id": "716",
       "name": "Deceleration Accumulator",
-      "description": "Quest: Trigger Stall 2 times. Reward: Stall abilities trigger 2 seconds faster.",
+      "description": "Quest: Trigger Stall 3 times. Reward: Stall abilities trigger 3 seconds faster.",
       "raw_template": "Quest: Trigger Stall {0} times. Reward: Stall abilities trigger {0} seconds faster.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_716-2c079c0ab4db.webp",
@@ -3205,7 +3205,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_718": {
       "id": "718",
       "name": "Shard Resonator",
-      "description": "On Shards generated, Heroes gain 400 Shields.",
+      "description": "On Shards generated, Heroes gain 1000 Shields.",
       "raw_template": "On Shards generated, Heroes gain {0} Shields.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_718-1fa8c7d3930c.webp",
@@ -3214,7 +3214,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_719": {
       "id": "719",
       "name": "Shard Accumulator",
-      "description": "Quest: Generate 20 Shards. Reward: At start of combat, gain 2 Shards.",
+      "description": "Quest: Generate 20 Shards. Reward: At start of combat, gain 20 Shards.",
       "raw_template": "Quest: Generate {0} Shards. Reward: At start of combat, gain {0} Shards.",
       "rarity": "unique",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_719-63d92d2dfda7.webp",
@@ -3223,7 +3223,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_720": {
       "id": "720",
       "name": "Starter Kit: Instant Shards",
-      "description": "Gain {0} Shards.",
+      "description": "Gain 50 Shards.",
       "raw_template": "Gain {0} Shards.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_720.webp",
@@ -3232,7 +3232,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_723": {
       "id": "723",
       "name": "Starter Kit: Temporary Shard Boost",
-      "description": "For Combat #{0} and Combat #{1}, earn {2} extra Shards per surviving Hero at end of combat.",
+      "description": "For Combat #1 and Combat #2, earn 1 extra Shards per surviving Hero at end of combat.",
       "raw_template": "For Combat #{0} and Combat #{1}, earn {2} extra Shards per surviving Hero at end of combat.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_723.webp",
@@ -3241,7 +3241,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_724": {
       "id": "724",
       "name": "Starter Kit: Sustained Shard Boost",
-      "description": "Until the Act Boss, earn {0} extra Shard per surviving Hero at end of combat.",
+      "description": "Until the Act Boss, earn 1 extra Shard per surviving Hero at end of combat.",
       "raw_template": "Until the Act Boss, earn {0} extra Shard per surviving Hero at end of combat.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_724.webp",
@@ -3313,7 +3313,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_734": {
       "id": "734",
       "name": "Starter Kit: Temporary Item Discount",
-      "description": "Until Combat #{0}, items cost {1} less.",
+      "description": "Until Combat #3, items cost 2 less.",
       "raw_template": "Until Combat #{0}, items cost {1} less.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_734.webp",
@@ -3322,7 +3322,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_736": {
       "id": "736",
       "name": "Starter Kit: Instant Attack Boost",
-      "description": "A Hero permanently gained {0} Attack.",
+      "description": "A Hero permanently gained 10 Attack.",
       "raw_template": "A Hero permanently gained {0} Attack.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_736.webp",
@@ -3331,7 +3331,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_737": {
       "id": "737",
       "name": "Starter Kit: Instant Max HP Boost",
-      "description": "A Hero permanently gained {0} Max HP.",
+      "description": "A Hero permanently gained 100 Max HP.",
       "raw_template": "A Hero permanently gained {0} Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_737.webp",
@@ -3340,7 +3340,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_738": {
       "id": "738",
       "name": "Starter Kit: Instant Defense Boost",
-      "description": "A Hero permanently gained {0} Defense.",
+      "description": "A Hero permanently gained 15 Defense.",
       "raw_template": "A Hero permanently gained {0} Defense.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_738.webp",
@@ -3349,7 +3349,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_739": {
       "id": "739",
       "name": "Starter Kit: Instant Crit Boost",
-      "description": "A Hero permanently gained {0} Crit.",
+      "description": "A Hero permanently gained 10 Crit.",
       "raw_template": "A Hero permanently gained {0} Crit.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_739.webp",
@@ -3358,7 +3358,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_740": {
       "id": "740",
       "name": "Starter Kit: Instant Attack Speed Boost",
-      "description": "A Hero permanently gained {0} Attack Speed.",
+      "description": "A Hero permanently gained 10 Attack Speed.",
       "raw_template": "A Hero permanently gained {0} Attack Speed.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_740.webp",
@@ -3367,7 +3367,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_741": {
       "id": "741",
       "name": "Starter Kit: Instant Mana Regen Boost",
-      "description": "A Hero permanently gained {0} Mana Regen.",
+      "description": "A Hero permanently gained 2 Mana Regen.",
       "raw_template": "A Hero permanently gained {0} Mana Regen.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_741.webp",
@@ -3376,7 +3376,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_742": {
       "id": "742",
       "name": "Starter Kit: Instant Magic Boost",
-      "description": "A Hero permanently gained {0} Magic.",
+      "description": "A Hero permanently gained 15 Magic.",
       "raw_template": "A Hero permanently gained {0} Magic.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_742.webp",
@@ -3385,7 +3385,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_757": {
       "id": "757",
       "name": "Starter Kit: Temporary Attack Growth",
-      "description": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Attack.",
+      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 5 Attack.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Attack.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_757.webp",
@@ -3394,7 +3394,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_758": {
       "id": "758",
       "name": "Starter Kit: Temporary Max HP Growth",
-      "description": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Max HP.",
+      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 50 Max HP.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_758.webp",
@@ -3403,7 +3403,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_759": {
       "id": "759",
       "name": "Starter Kit: Temporary Defense Growth",
-      "description": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Defense.",
+      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 8 Defense.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Defense.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_759.webp",
@@ -3412,7 +3412,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_760": {
       "id": "760",
       "name": "Starter Kit: Temporary Crit Growth",
-      "description": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Crit.",
+      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 5 Crit.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Crit.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_760.webp",
@@ -3421,7 +3421,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_761": {
       "id": "761",
       "name": "Starter Kit: Temporary Attack Speed Growth",
-      "description": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Attack Speed.",
+      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 5 Attack Speed.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Attack Speed.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_761.webp",
@@ -3430,7 +3430,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_762": {
       "id": "762",
       "name": "Starter Kit: Temporary Mana Regen Growth",
-      "description": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Mana Regen.",
+      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 1 Mana Regen.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Mana Regen.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_762.webp",
@@ -3439,7 +3439,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_763": {
       "id": "763",
       "name": "Starter Kit: Temporary Magic Growth",
-      "description": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Magic.",
+      "description": "At the start of Combat #1 and Combat #2, Heroes permanently gain 8 Magic.",
       "raw_template": "At the start of Combat #{0} and Combat #{1}, Heroes permanently gain {2} Magic.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_763.webp",
@@ -3448,7 +3448,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_764": {
       "id": "764",
       "name": "Starter Kit: Sustained Attack",
-      "description": "Until the Act Boss, Heroes gain {0} Attack.",
+      "description": "Until the Act Boss, Heroes gain 15 Attack.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Attack.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_764.webp",
@@ -3457,7 +3457,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_771": {
       "id": "771",
       "name": "Starter Kit: Sustained Item Expansion",
-      "description": "Until the Act Boss, Heroes can equip an additional item (Max: {0}).",
+      "description": "Until the Act Boss, Heroes can equip an additional item (Max: 4).",
       "raw_template": "Until the Act Boss, Heroes can equip an additional item (Max: {0}).",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_771.webp",
@@ -3466,7 +3466,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_777": {
       "id": "777",
       "name": "Starter Kit: Sustained Max HP",
-      "description": "Until the Act Boss, Heroes gain {0} Max HP.",
+      "description": "Until the Act Boss, Heroes gain 150 Max HP.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Max HP.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_777.webp",
@@ -3475,7 +3475,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_778": {
       "id": "778",
       "name": "Starter Kit: Sustained Defense",
-      "description": "Until the Act Boss, Heroes gain {0} Defense.",
+      "description": "Until the Act Boss, Heroes gain 20 Defense.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Defense.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_778.webp",
@@ -3484,7 +3484,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_779": {
       "id": "779",
       "name": "Starter Kit: Sustained Crit",
-      "description": "Until the Act Boss, Heroes gain {0} Crit.",
+      "description": "Until the Act Boss, Heroes gain 15 Crit.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Crit.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_779.webp",
@@ -3493,7 +3493,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_780": {
       "id": "780",
       "name": "Starter Kit: Sustained Attack Speed",
-      "description": "Until the Act Boss, Heroes gain {0} Attack Speed.",
+      "description": "Until the Act Boss, Heroes gain 15 Attack Speed.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Attack Speed.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_780.webp",
@@ -3502,7 +3502,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_781": {
       "id": "781",
       "name": "Starter Kit: Sustained Mana Regen",
-      "description": "Until the Act Boss, Heroes gain {0} Mana Regen.",
+      "description": "Until the Act Boss, Heroes gain 3 Mana Regen.",
       "raw_template": "Until the Act Boss, Heroes gain {0} Mana Regen.",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_781.webp",
@@ -3511,7 +3511,7 @@ window.GUILD_RUN_DATABASE = {
     "Relic_782": {
       "id": "782",
       "name": "Starter Kit: Sustained Magic",
-      "description": "Until the Act Boss, Heroes gain {0} Magic",
+      "description": "Until the Act Boss, Heroes gain 20 Magic",
       "raw_template": "Until the Act Boss, Heroes gain {0} Magic",
       "rarity": "common",
       "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_782.webp",
