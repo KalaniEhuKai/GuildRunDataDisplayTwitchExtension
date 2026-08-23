@@ -8,14 +8,14 @@ This document outlines the official technical pipeline used to extract, classify
 
 ```mermaid
 flowchart TD
-    A["Local Game Files (Offline)"] --> B["Step 1: Fresh Offline Game-Data Extraction (NO CACHED DATA)"]
+    A["Local Game Files (Offline)"] --> B["Step 1: Fresh Offline Game-Data Extraction (100% PURE, ZERO WIKI INPUT)"]
     B --> C["1a. Extract String Templates (localization-string-tables-english.bundle)"]
     B --> D["1b. Extract Relic Metadata & Icons (RelicSheetHolder in sharedassets1.assets)"]
     B --> E["1c. Decompile Fresh C# Relic Registrations & Action Constructors (GameAssembly.dll + global-metadata.dat)"]
     B --> F["1d. Execute C# Action Parameter Mapping Engine (Handling Non-1:1 Indexing & Sentinels)"]
     C & D & E & F --> G["Generated Offline Game Database"]
 
-    H["Public Wiki (https://guildrun.wiki/relics/)"] --> I["Step 2: Scrape Live Public Wiki Data"]
+    H["Public Wiki (https://guildrun.wiki/relics/)"] --> I["Step 2: Scrape Live Public Wiki Data (Isolated for Diff Verification)"]
     
     G --> J["Step 3: Automated Offline DB vs Wiki Diffing Engine"]
     I --> J
@@ -30,15 +30,17 @@ flowchart TD
 
 > [!IMPORTANT]
 > **Official Database Update Protocol**:
-> 1. **No Stale Cached Data Policy**:
->    **NEVER** use old cached JSON parameter files (`exact_base_relic_parameters.json`, `relic_asset_parameters.json`) or stale `.assets` float caches. Every database generation run **MUST** execute a fresh extraction directly from local game binary files (`GameAssembly.dll` + `global-metadata.dat` + Addressables bundles).
-> 2. **Dynamic Ascension-Scaling Relics**:
+> 1. **Strict Offline Isolation Policy (Step 1)**:
+>    Step 1 **MUST** run 100% purely from local game binaries (`GameAssembly.dll` + `global-metadata.dat` + Addressables bundles), with **ZERO input, reading, or dependency on `guildrun.wiki` or external web scrapers**. Web scraping occurs strictly in Step 2 for post-generation diffing.
+> 2. **No Stale Cached Data Policy**:
+>    **NEVER** use old cached JSON parameter files (`exact_base_relic_parameters.json`, `relic_asset_parameters.json`) or stale `.assets` float caches. Every database generation run **MUST** execute a fresh extraction directly from local game binary files.
+> 3. **Dynamic Ascension-Scaling Relics**:
 >    For certain internal/starter relics (e.g. `Relic_720` *Starter Kit: Instant Shards*), **there is NO static constant parameter value** in game files. In the game engine, parameters for these relics are calculated dynamically at runtime based on the player's active Ascension Rank / Run Difficulty. These placeholders (`{0}`, `{1}`) are preserved clean in the database so the Twitch Extension can dynamically compute or bind live RAM values during a broadcast.
-> 3. **Primary Generation (Fresh Game Binaries)**:
->    Generate the initial database using the **100% fresh offline extraction pipeline** from local game files (`localization-string-tables-english.bundle`, `sharedassets1.assets`, and `GameAssembly.dll`).
-> 4. **Verification Acquisition (Public Wiki Scrape)**:
->    Scrape active public data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/).
-> 5. **Automated Diffing & User Review**:
+> 4. **Primary Generation (Fresh Local Game Binaries)**:
+>    Generate the initial database using the **100% pure offline extraction pipeline** from local game files (`localization-string-tables-english.bundle`, `sharedassets1.assets`, and `GameAssembly.dll`).
+> 5. **Verification Acquisition (Public Wiki Scrape - Step 2)**:
+>    Scrape active public data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/) strictly as an independent verification source.
+> 6. **Automated Diffing & User Review (Steps 3 & 4)**:
 >    Compare the fresh offline game-file database against the Wiki scrape, and **present all diffs to the user for review and final decision**.
 
 ---
