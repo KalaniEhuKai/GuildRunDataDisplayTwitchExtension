@@ -12,7 +12,7 @@ flowchart TD
     B --> C["1a. Extract String Templates (localization-string-tables-english.bundle)"]
     B --> D["1b. Extract Relic Metadata & Icons (RelicSheetHolder in sharedassets1.assets)"]
     B --> E["1c. Decompile Fresh C# Relic Registrations & Action Constructors (GameAssembly.dll + global-metadata.dat)"]
-    B --> F["1d. Execute C# Action Parameter Mapping Engine (Handling Non-1:1 Indexing & Sentinels)"]
+    B --> F["1d. Execute C# Action Parameter Mapping Engine & Automated Ascension Detection"]
     C & D & E & F --> G["Generated Offline Game Database"]
 
     H["Public Wiki (https://guildrun.wiki/relics/)"] --> I["Step 2: Scrape Live Public Wiki Data (Isolated for Diff Verification)"]
@@ -34,8 +34,8 @@ flowchart TD
 >    Step 1 **MUST** run 100% purely from local game binaries (`GameAssembly.dll` + `global-metadata.dat` + Addressables bundles), with **ZERO input, reading, or dependency on `guildrun.wiki` or external web scrapers**. Web scraping occurs strictly in Step 2 for post-generation diffing.
 > 2. **No Stale Cached Data Policy**:
 >    **NEVER** use old cached JSON parameter files (`exact_base_relic_parameters.json`, `relic_asset_parameters.json`) or stale `.assets` float caches. Every database generation run **MUST** execute a fresh extraction directly from local game binary files.
-> 3. **Dynamic Ascension-Scaling Relics**:
->    For certain internal/starter relics (e.g. `Relic_720` *Starter Kit: Instant Shards*), **there is NO static constant parameter value** in game files. In the game engine, parameters for these relics are calculated dynamically at runtime based on the player's active Ascension Rank / Run Difficulty. These placeholders (`{0}`, `{1}`) are preserved clean in the database so the Twitch Extension can dynamically compute or bind live RAM values during a broadcast.
+> 3. **Automated Programmatic Ascension-Scaling Detection**:
+>    For relics whose C# registration inherits from `AscensionScalingAction` / `SingleBattleBoostAction` or whose localized string templates indicate Ascension / Run Difficulty scaling (`Starter Kit:`, `Combat #`, `Until the Act Boss`), the generator **automatically appends an asterisk `*` to the substituted baseline parameter values** (e.g. `50*`, `15*`). This ensures that any new scaling relics added in future game updates are automatically detected and flagged without manual intervention!
 > 4. **Primary Generation (Fresh Local Game Binaries)**:
 >    Generate the initial database using the **100% pure offline extraction pipeline** from local game files (`localization-string-tables-english.bundle`, `sharedassets1.assets`, and `GameAssembly.dll`).
 > 5. **Verification Acquisition (Public Wiki Scrape - Step 2)**:
@@ -78,7 +78,7 @@ All 408 relics in game files are classified into **3 distinct categories**:
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Group 1** | **Pure Static Text** | Relics with zero `{0}` placeholders and no quest variables. | **36 relics** | String Tables | **N/A** (0 placeholders) |
 | **Group 2** | **Pure Asset Constants** | Relics with static parameters defined in `.assets` files without custom C# logic. | **74 relics** | `GameAssembly.dll` / `PassiveAbilityHolder` | **100% 1:1 Match**: Floats map directly to `{0}`, `{1}`. |
-| **Group 3** | **Code-Defined / Dynamic / Quests** | Relics with custom C# logic in `RelicEffectsProvider.cs`. | **298 relics** | `GameAssembly.dll` (`RelicEffectsProvider.cs`) | **Non-1:1 Mapping & Ascension Scaling**: Execute C# `FormatDescription()` index mapping on `Action` constructor parameters. Dynamic Ascension-scaling relics retain clean `{0}`, `{1}` placeholders. |
+| **Group 3** | **Code-Defined / Dynamic / Quests** | Relics with custom C# logic in `RelicEffectsProvider.cs`. | **298 relics** | `GameAssembly.dll` (`RelicEffectsProvider.cs`) | **Non-1:1 Mapping & Ascension Scaling**: Execute C# `FormatDescription()` index mapping on `Action` constructor parameters. Dynamic Ascension-scaling relics append `*` to baseline values. |
 
 ---
 
@@ -90,8 +90,8 @@ All 408 relics in game files are classified into **3 distinct categories**:
 >    For trigger relics (e.g. `Relic_711` *Acceleration Fluctuator*), the `Action` constructor receives `[10.0, 10.0, 10.0]`. The leading element `[0]` (`10.0`) is an internal C# event flag (`TriggerType.Rush`) and **must be skipped**, while elements `[1]` and `[2]` map to `{0}` (Attack Speed) and `{1}` (Attack).
 > 2. **Quest Requirement & Reward Reuse**:
 >    For Quest relics (e.g. `Relic_1018` *Poison Vessel*), `{0}` is reused for both Quest Target and Reward. Element `[0]` (`100`) populates all `{0}` instances, while element `[1]` (`20`) populates `{1}`.
-> 3. **Dynamic Ascension-Scaling Relics**:
->    Starter kits (e.g. `Relic_720` *Starter Kit: Instant Shards*) do not store static float constants in C#. The C# runtime calculates `{0}` dynamically based on active Ascension Rank (`Ascension 1 = 50`, `Ascension 5 = 35`, `Ascension 10 = 20`). These placeholders remain `{0}` in `guildrundatabase.js` for dynamic Twitch Extension runtime computation.
+> 3. **Automated Ascension-Scaling Detection**:
+>    Any relic registered via `SingleBattleBoostAction` / `AscensionScalingAction` or matching string keywords (`Starter Kit:`, `Combat #`, `Until the Act Boss`) automatically formats values with an asterisk (e.g. `50*`, `15*`).
 
 ---
 
@@ -108,14 +108,14 @@ All 408 relics in game files are classified into **3 distinct categories**:
 
 ```json
 {
-  "Relic_6010": {
-    "id": "6010",
-    "name": "All In",
-    "description": "Gain 45 Shards. Start with Emergency Rewind unavailable.",
-    "raw_template": "Gain {0} Shards. Start with Emergency Rewind unavailable.",
-    "scraped_description": "Gain 40 Shards. Start with Emergency Rewind unavailable.",
-    "rarity": "unique",
-    "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_6010-388279bc9572.webp"
+  "Relic_720": {
+    "id": "720",
+    "name": "Starter Kit: Instant Shards",
+    "description": "Gain 50* Shards.",
+    "raw_template": "Gain {0} Shards.",
+    "rarity": "common",
+    "icon": "https://pub-5518a73f4c5c4c6dbd8ea6053016bf1c.r2.dev/guildrun/database/relics/Relic_720.webp",
+    "is_ascension_scaling": true
   }
 }
 ```
