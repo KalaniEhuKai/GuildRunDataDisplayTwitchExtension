@@ -1,6 +1,6 @@
-# Guild Run Relic Database Generation Workflow
+# Guild Run Relic Database Generation Workflow & Infrastructure Protocol
 
-This document outlines the official technical pipeline used to extract, classify, resolve, verify, and generate the `guildrundatabase.json` / `guildrundatabase.js` for the **Guild Run Twitch Extension** and **Game Data Bridge**.
+This document outlines the official technical pipeline used to extract, classify, resolve, verify, and generate `guildrundatabase.json` / `guildrundatabase.js` for the **Guild Run Twitch Extension** and **Game Data Bridge**.
 
 ---
 
@@ -22,7 +22,45 @@ flowchart TD
     
     J --> K["Step 4: Present Diffs to User for Review & Approval"]
     K --> L["Step 5: Write Approved Database (guildrundatabase.js) & Package extension.zip"]
+    L --> M["Step 6: Export CDN Payloads (version.json & guildrundatabase.json)"]
 ```
+
+---
+
+## Infrastructure Architecture & Remote Hot-Reload Sync
+
+```mermaid
+flowchart LR
+    subgraph Local Client [Twitch Overlay Client]
+        Overlay["overlay.js"] --> RAM["window.GUILD_RUN_DATABASE (RAM)"]
+        Overlay --> Cache["localStorage ('guild_run_db_cache')"]
+    end
+
+    subgraph Global CDN [jsDelivr / GitHub Edge CDN]
+        Overlay -->|1. Non-Blocking 50-byte Check| Ver["version.json"]
+        Overlay -->|2. Patch Hot-Reload Payload| DBPayload["guildrundatabase.json"]
+    end
+
+    subgraph Backend Bridge [Live Streamer Bridge]
+        Supa["Supabase Edge Functions"] --> Overlay
+        CF["Cloudflare Workers Proxy"] --> Overlay
+    end
+```
+
+### Infrastructure Components & Endpoints
+
+1. **Supabase Edge Functions (Primary Backend Bridge API)**:
+   - Endpoint: `https://xikiyonkixttbmdagehh.supabase.co/functions/v1/bridge`
+   - Purpose: Primary backend database, streamer authentication, and live game session state bridge.
+
+2. **Cloudflare Workers (Serverless Proxy Bridge)**:
+   - Endpoint: `https://twitch-local-game-data-bridge.kalani-ehu-kai.workers.dev`
+   - Purpose: Serverless edge worker proxy for local streamer RAM data payloads.
+
+3. **jsDelivr Global CDN (Remote Hot-Reload Database Hosting)**:
+   - Version Check: `https://cdn.jsdelivr.net/gh/KalaniEhuKai/GuildRunDataDisplayTwitchExtension@main/version.json`
+   - Full Database: `https://cdn.jsdelivr.net/gh/KalaniEhuKai/GuildRunDataDisplayTwitchExtension@main/guildrundatabase.json`
+   - Purpose: Zero-cost, zero-latency global edge CDN allowing instant game balance patch updates without waiting for Twitch extension re-approval.
 
 ---
 
@@ -42,6 +80,8 @@ flowchart TD
 >    Scrape active public data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/) strictly as an independent verification source.
 > 6. **Automated Diffing & User Review (Steps 3 & 4)**:
 >    Compare the fresh offline game-file database against the Wiki scrape, and **present all diffs to the user for review and final decision**.
+> 7. **CDN Hot-Reload Export (Step 6)**:
+>    Run `python tools/export_r2_database_payloads.py` to generate `guildrundatabase.json` and `version.json` for instant CDN hot-reloading.
 
 ---
 
@@ -82,25 +122,13 @@ All 408 relics in game files are classified into **3 distinct categories**:
 
 ---
 
-### **Handling Non-1:1 Parameter Indexing, Sentinels, & Ascension Scaling**
-
-> [!IMPORTANT]
-> **Rules for Action Constructor Parameter Mapping**:
-> 1. **Leading C# Event Listener / Trigger Flags**:
->    For trigger relics (e.g. `Relic_711` *Acceleration Fluctuator*), the `Action` constructor receives `[10.0, 10.0, 10.0]`. The leading element `[0]` (`10.0`) is an internal C# event flag (`TriggerType.Rush`) and **must be skipped**, while elements `[1]` and `[2]` map to `{0}` (Attack Speed) and `{1}` (Attack).
-> 2. **Quest Requirement & Reward Reuse**:
->    For Quest relics (e.g. `Relic_1018` *Poison Vessel*), `{0}` is reused for both Quest Target and Reward. Element `[0]` (`100`) populates all `{0}` instances, while element `[1]` (`20`) populates `{1}`.
-> 3. **Automated Ascension-Scaling Detection**:
->    Any relic registered via `SingleBattleBoostAction` / `AscensionScalingAction` or matching string keywords (`Starter Kit:`, `Combat #`, `Until the Act Boss`) automatically formats values with an asterisk (e.g. `50*`, `15*`).
-
----
-
-## Verification & Deployment (Steps 2–5)
+## Verification & Deployment (Steps 2–6)
 
 1. **Step 2: Wiki Scrape**: Scrape active public relic data from [`https://guildrun.wiki/relics/`](https://guildrun.wiki/relics/).
 2. **Step 3: Automated Diffing Engine**: Run `compare_offline_game_db_vs_wiki_scrape.py` to generate diffs.
 3. **Step 4: User Review & Approval (Node K)**: Present all diffs directly to the user for explicit approval.
 4. **Step 5: Deployment & Packaging (Node L)**: Write approved data to `guildrundatabase.js` and `guildrundatabase.new.js`, then run `node tools/build-zip.js` to package `extension.zip`.
+5. **Step 6: CDN Hot-Reload Export**: Export `guildrundatabase.json` and `version.json` via `python tools/export_r2_database_payloads.py`.
 
 ---
 
