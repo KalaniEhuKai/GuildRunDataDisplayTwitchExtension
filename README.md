@@ -49,6 +49,18 @@ flowchart TD
 
 ---
 
+## Payload Schema Versioning & Backwards Compatibility Policy
+
+> [!IMPORTANT]
+> **Payload Schema Versioning Protocol**:
+> 1. **`BridgeSchemaVersion` Tracking**: Every payload received from the data bridge contains a top-level `"BridgeSchemaVersion"` string (e.g. `"1.1.0"`).
+> 2. **Incrementing Version**: Always increment `BridgeSchemaVersion` when modifying or adding schema keys.
+> 3. **Handling Incompatible Changes**: Future overlay releases should inspect `data.BridgeSchemaVersion` to gracefully handle schema migrations and backwards-incompatible payload changes.
+> 4. **Future Status String Migration Protocol**:
+>    To maintain 100% backwards compatibility with legacy extension overlays in production, the status string remains `"no_file_found"` even when only `Profile` data is present without an active `Run` file. In the future, once v1.1.0+ extension builds are deployed to 100% of production users, the backend status string can transition to distinguish `"no_active_run"` (Profile found, no Run) vs `"no_file_found"` (no files found).
+
+---
+
 ## Features & Hover-Zone UX
 
 - **Top-Left Hover Zone (`Relics`)**: Hovering your mouse into the top-left region opens an active Relics popover showing acquired relics.
