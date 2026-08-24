@@ -294,9 +294,14 @@ async function fetchLiveGameData() {
       return;
     }
 
-    // Check if streamer has no active run file
-    if (data.status === 'no_file_found') {
-      renderNoRunState('No active run');
+    // NOTE FOR FUTURE MAINTAINERS & DEVELOPERS:
+    // 1. SCHEMA VERSIONING: data.BridgeSchemaVersion (e.g. '1.1.0') declares the uploaded payload schema version.
+    //    Use BridgeSchemaVersion checks to handle backwards-incompatible changes or new payload structures.
+    // 2. FUTURE STATUS MIGRATION: In the future, once this v1.1.0+ overlay is 100% deployed to all production viewers,
+    //    the dashboard can switch status to "no_active_run" (Profile found, no Run file). We support both "no_file_found"
+    //    and "no_active_run" here to maintain 100% seamless transition.
+    if (data.status === 'no_file_found' || data.status === 'no_active_run') {
+      renderNoRunState('No active run', data);
       return;
     }
 
@@ -309,7 +314,7 @@ async function fetchLiveGameData() {
   }
 }
 
-function renderNoRunState(subMsg = 'No active run') {
+function renderNoRunState(subMsg = 'No active run', data = null) {
   // Update Relics badge count
   if ($('relics-count-badge')) $('relics-count-badge').textContent = '0';
   if ($('relics-header-count')) $('relics-header-count').textContent = '0 Relics';
@@ -319,6 +324,14 @@ function renderNoRunState(subMsg = 'No active run') {
   if ($('no-challenge-view')) $('no-challenge-view').hidden = false;
   if ($('relics-list')) $('relics-list').innerHTML = '';
   if ($('relics-empty-view')) $('relics-empty-view').hidden = false;
+
+  // Render Profile DTO Stats (Win Streak & Best Streak) on No Active Run view
+  const profile = (data && typeof data === 'object') ? data.ProfileDto : null;
+  const currentStreak = (profile && typeof profile.CurrentStreak === 'number') ? profile.CurrentStreak : '?';
+  const bestStreak = (profile && typeof profile.BestStreak === 'number') ? profile.BestStreak : '?';
+
+  if ($('val-no-run-streak')) $('val-no-run-streak').textContent = currentStreak;
+  if ($('val-no-run-best-streak')) $('val-no-run-best-streak').textContent = bestStreak;
 }
 
 function renderOfflineState() {

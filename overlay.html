@@ -49,7 +49,7 @@
           
           <!-- Active Run View -->
           <div id="active-challenge-view">
-            <!-- Stats Grid -->
+            <!-- Active Run Stats Grid -->
             <div class="run-stats-grid">
               <div class="stat-box">
                 <div class="stat-box-label">Act</div>
@@ -63,6 +63,14 @@
                 <div class="stat-box-label">Hero Deaths</div>
                 <div class="stat-box-value" id="val-deaths">0</div>
               </div>
+            </div>
+
+            <!-- Visual Divider -->
+            <div class="stats-divider"></div>
+            <div class="stats-section-title">Career Streaks</div>
+
+            <!-- Streak Stats Grid -->
+            <div class="run-stats-grid">
               <div class="stat-box">
                 <div class="stat-box-label">Win Streak</div>
                 <div class="stat-box-value" id="val-streak">?</div>
@@ -74,11 +82,27 @@
             </div>
           </div>
 
-          <!-- Empty / Offline State -->
+          <!-- Empty / Idle State (Between Runs or Main Menu) -->
           <div id="no-challenge-view" class="empty-state" hidden>
             <div class="empty-icon">🛡️</div>
-            <div class="empty-title">No Active Challenge</div>
-            <div class="empty-desc">The streamer is not currently in an active Guild Run challenge session.</div>
+            <div class="empty-title">No Active Run</div>
+            <div class="empty-desc">The streamer is currently between runs.</div>
+
+            <!-- Visual Divider -->
+            <div class="stats-divider"></div>
+            <div class="stats-section-title">Career Streaks</div>
+
+            <!-- Streak Stats Grid (Visible Between Runs!) -->
+            <div class="run-stats-grid">
+              <div class="stat-box">
+                <div class="stat-box-label">Win Streak</div>
+                <div class="stat-box-value" id="val-no-run-streak">?</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-box-label">Best Streak</div>
+                <div class="stat-box-value" id="val-no-run-best-streak">?</div>
+              </div>
+            </div>
           </div>
 
         </div>

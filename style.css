@@ -411,6 +411,22 @@ body {
   letter-spacing: 0.05em;
 }
 
+.stats-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 12px 0 8px 0;
+  width: 100%;
+}
+
+.stats-section-title {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
 .party-list {
   display: flex;
   flex-direction: column;
