@@ -348,6 +348,14 @@ function renderActiveRunState(data) {
   if ($('val-floor')) $('val-floor').textContent = fight;
   if ($('val-deaths')) $('val-deaths').textContent = deaths;
 
+  // Render Profile DTO Stats (Win Streak & Best Streak)
+  const profile = data.ProfileDto || {};
+  const currentStreak = profile.CurrentStreak ?? 0;
+  const bestStreak = profile.BestStreak ?? 0;
+
+  if ($('val-streak')) $('val-streak').textContent = `${currentStreak} 🔥`;
+  if ($('val-best-streak')) $('val-best-streak').textContent = `${bestStreak} 🏆`;
+
   // Render Relics (Top-Left Zone)
   const relicsMap = data.PlayerDataDto?.ActiveRelics || data.ActiveRelics || {};
   renderRelics(relicsMap);
