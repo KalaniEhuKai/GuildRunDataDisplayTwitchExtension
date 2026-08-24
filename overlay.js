@@ -349,12 +349,12 @@ function renderActiveRunState(data) {
   if ($('val-deaths')) $('val-deaths').textContent = deaths;
 
   // Render Profile DTO Stats (Win Streak & Best Streak)
-  const profile = data.ProfileDto || {};
-  const currentStreak = profile.CurrentStreak ?? 0;
-  const bestStreak = profile.BestStreak ?? 0;
+  const profile = data.ProfileDto;
+  const currentStreak = (profile && typeof profile.CurrentStreak === 'number') ? profile.CurrentStreak : '?';
+  const bestStreak = (profile && typeof profile.BestStreak === 'number') ? profile.BestStreak : '?';
 
-  if ($('val-streak')) $('val-streak').textContent = `${currentStreak} 🔥`;
-  if ($('val-best-streak')) $('val-best-streak').textContent = `${bestStreak} 🏆`;
+  if ($('val-streak')) $('val-streak').textContent = currentStreak;
+  if ($('val-best-streak')) $('val-best-streak').textContent = bestStreak;
 
   // Render Relics (Top-Left Zone)
   const relicsMap = data.PlayerDataDto?.ActiveRelics || data.ActiveRelics || {};
